@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DATA_PATH = path.resolve(process.cwd(), 'public', 'data', 'animals.json');
-const ACTIVE_LANGS = ['en', 'es', 'fr', 'de'];
+const ACTIVE_LANGS = ['en', 'es', 'fr', 'de', 'ru', 'el'];
 const VALID_CATEGORIES = new Set([
   'mammal',
   'bird',
@@ -11,6 +11,15 @@ const VALID_CATEGORIES = new Set([
   'fish',
   'invertebrate',
 ]);
+
+const ALPHABETS = {
+  en: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),
+  es: 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'.split(''),
+  fr: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),
+  de: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),
+  ru: 'АБВГДЕЁЖЗИКЛМНОПРСТУФХЦЧШЩЭЮЯ'.split(''),
+  el: 'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ'.split(''),
+};
 
 const FORBIDDEN_EN_PREFIXES = [
   'green ', 'black ', 'white ', 'red ', 'blue ', 'yellow ', 'brown ',
@@ -23,6 +32,7 @@ const FORBIDDEN_EN_PREFIXES = [
 function getStartingLetter(name, lang) {
   const ch = name.trim()[0].toLocaleUpperCase(lang);
   if (lang === 'es' && ch === 'Ñ') return 'Ñ';
+  if (lang === 'ru') return ch;
   return ch.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
@@ -58,6 +68,12 @@ for (const animal of animals) {
     if (!trans || typeof trans.name !== 'string' || !trans.name.trim()) {
       console.error(`Missing ${lang} translation for ${animal.id}`);
       errors++;
+      continue;
+    }
+
+    if ((lang === 'ru' || lang === 'el') && /[A-Za-z]/.test(trans.name)) {
+      console.error(`Unexpected Latin characters in ${lang.toUpperCase()} name for ${animal.id}: "${trans.name}"`);
+      errors++;
     }
   }
 
@@ -71,16 +87,15 @@ for (const animal of animals) {
 for (const lang of ACTIVE_LANGS) {
   const seenNames = new Map();
   const counts = {};
-  const alphabet =
-    lang === 'es'
-      ? 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'.split('')
-      : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const alphabet = ALPHABETS[lang];
 
   for (const animal of animals) {
     const name = animal.translations[lang].name;
     const key = name.toLowerCase();
     if (seenNames.has(key)) {
-      console.error(`Duplicate ${lang.toUpperCase()} canonical name "${name}": ${seenNames.get(key)} & ${animal.id}`);
+      console.error(
+        `Duplicate ${lang.toUpperCase()} canonical name "${name}": ${seenNames.get(key)} & ${animal.id}`
+      );
       errors++;
     }
     seenNames.set(key, animal.id);
@@ -106,4 +121,6 @@ if (errors > 0) {
   process.exit(1);
 }
 
-console.log(`✓ Validated ${animals.length} animals across ${ACTIVE_LANGS.join(', ').toUpperCase()} with 0 errors.`);
+console.log(
+  `✓ Validated ${animals.length} animals across ${ACTIVE_LANGS.join(', ').toUpperCase()} with 0 errors.`
+);

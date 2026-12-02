@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ExternalLink, Globe2, Search, X } from 'lucide-react';
-import { ACTIVE_LANGUAGES, CATEGORY_LABELS, LANGUAGES, LANGUAGE_MAP } from '../data/languages';
+import { ACTIVE_LANGUAGES, CATEGORY_LABELS, LANGUAGE_MAP } from '../data/languages';
 import type { ActiveLanguageCode, AnimalCategory, AnimalEntry } from '../types/animal';
 import { normalizeTerm, type LanguageIndex } from '../utils/animalMatcher';
 import { CATEGORY_STYLE, CategoryIcon } from './CategoryIcon';
@@ -38,7 +38,6 @@ export function AtlasView({
   const sentinelRef = useRef<HTMLDivElement>(null);
 
   const langConfig = LANGUAGE_MAP[language];
-  const plannedLanguages = LANGUAGES.filter((l) => !l.available);
   const datasetUrl = `${import.meta.env.BASE_URL}data/animals.json`;
 
   const normalizedQuery = useMemo(() => normalizeTerm(query), [query]);
@@ -173,8 +172,8 @@ export function AtlasView({
             Animal Atlas · {langConfig.nativeName}
           </h1>
           <p className="mt-1 text-sm text-[#56635B]">
-            Sorted alphabetically by {langConfig.name} name. Search in English, Spanish, French, or
-            German at any time.
+            Sorted alphabetically by {langConfig.name} name. Search across English, Spanish, French,
+            German, Russian, or Greek at any time.
           </p>
         </div>
         <div className="font-mono-num rounded-full border border-[#E6DFD3] bg-white px-3.5 py-1.5 text-xs font-medium text-[#4A574F]">
@@ -193,7 +192,7 @@ export function AtlasView({
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search any animal in EN, ES, FR, or DE…"
+              placeholder="Search any animal in EN, ES, FR, DE, RU, or EL…"
               className="w-full rounded-2xl border border-[#E2DACB] bg-[#FAF7F2]/65 py-2.5 pr-9 pl-10 text-sm text-[#1D2A23] placeholder-[#95A099] transition-all focus:border-[#2B5B44] focus:bg-white focus:ring-2 focus:ring-[#2B5B44]/12 focus:outline-none"
             />
             {query && (
@@ -377,19 +376,14 @@ export function AtlasView({
             </div>
             <div>
               <h3 className="font-serif-display text-base font-semibold text-[#1D2A23]">
-                Open Dataset &amp; Expanding Languages
+                Open Multilingual Dataset
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[#56635B]">
-                All {index.totalAnimals} entries are stored in a single structured JSON file loaded
-                on demand, with alphabet and normalization support ready for{' '}
-                {plannedLanguages.map((l, i) => (
-                  <span key={l.code}>
-                    <strong className="text-[#1D2A23]">
-                      {l.name} ({l.nativeName}, {l.alphabet.length} letters)
-                    </strong>
-                    {i < plannedLanguages.length - 1 ? ' and ' : ''}
-                  </span>
-                ))}
+                All {index.totalAnimals} base animals are stored in a single accessible JSON file
+                covering Latin, Cyrillic, and Greek alphabets across{' '}
+                <strong className="text-[#1D2A23]">
+                  English, Español, Français, Deutsch, Русский, and Ελληνικά
+                </strong>
                 .
               </p>
             </div>

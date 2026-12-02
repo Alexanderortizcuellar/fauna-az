@@ -3,7 +3,7 @@ import type { ActiveLanguageCode, AnimalEntry, LanguageCode } from '../types/ani
 
 /**
  * Normalizes user input or animal names for tolerant multilingual matching.
- * Handles diacritics, ligatures (œ, æ, ß), hyphens, and apostrophes.
+ * Handles diacritics, ligatures (œ, æ, ß), Russian ё->е, Greek tonos & final sigma (ς->σ), hyphens, and apostrophes.
  */
 export function normalizeTerm(raw: string): string {
   return raw
@@ -13,6 +13,8 @@ export function normalizeTerm(raw: string): string {
     .replace(/ß/g, 'ss')
     .replace(/œ/g, 'oe')
     .replace(/æ/g, 'ae')
+    .replace(/ё/g, 'е')
+    .replace(/ς/g, 'σ')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/[-–—]/g, ' ')
@@ -61,7 +63,7 @@ function generateLookupKeys(raw: string, lang: ActiveLanguageCode): string[] {
 
 /**
  * Returns the canonical alphabet bucket letter for a given animal name in a language.
- * Preserves Ñ in Spanish, strips accent marks from vowels (Á -> A, É -> E, Ä -> A).
+ * Preserves Ñ in Spanish and Ё in Russian; strips accent marks (Á -> A, É -> E, Ä -> A, Ά -> Α, Ύ -> Υ).
  */
 export function getStartingLetter(name: string, lang: LanguageCode): string {
   const trimmed = name.trim();
@@ -73,7 +75,7 @@ export function getStartingLetter(name: string, lang: LanguageCode): string {
     return first;
   }
 
-  if (config.script === 'cyrillic' || config.script === 'greek') {
+  if (config.script === 'cyrillic') {
     return first;
   }
 

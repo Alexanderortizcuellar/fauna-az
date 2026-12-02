@@ -158,35 +158,39 @@ export function Header({
                 );
               })}
 
-              <div className="my-1.5 border-t border-[#EFEAE0]" />
-              <div className="px-3 py-1 text-[11px] font-semibold tracking-wider text-[#828E86] uppercase">
-                Planned Alphabets
-              </div>
-              {LANGUAGES.filter((l) => !l.available).map((lang) => (
-                <div
-                  key={lang.code}
-                  className="flex items-center justify-between rounded-xl px-3 py-2 text-left text-sm text-[#95A099]"
-                  title={lang.uiNote}
-                >
-                  <div className="flex items-center gap-2.5">
-                    <span className="font-mono-num w-6 text-xs font-medium text-[#A4AEA8]">
-                      {lang.shortLabel}
-                    </span>
-                    <div>
-                      <div className="flex items-center gap-1.5">
-                        <span>{lang.nativeName}</span>
-                        <span className="rounded-full bg-[#F3EEE5] px-1.5 py-0.5 text-[10px] font-medium text-[#7C867F]">
-                          Soon
-                        </span>
-                      </div>
-                      <div className="text-[11px] text-[#A2ACA6]">
-                        {lang.name} · {lang.alphabet.length} letters ready
-                      </div>
-                    </div>
+              {LANGUAGES.some((l) => !l.available) && (
+                <>
+                  <div className="my-1.5 border-t border-[#EFEAE0]" />
+                  <div className="px-3 py-1 text-[11px] font-semibold tracking-wider text-[#828E86] uppercase">
+                    Planned Alphabets
                   </div>
-                  <Lock className="h-3.5 w-3.5 text-[#C1C8C3]" />
-                </div>
-              ))}
+                  {LANGUAGES.filter((l) => !l.available).map((lang) => (
+                    <div
+                      key={lang.code}
+                      className="flex items-center justify-between rounded-xl px-3 py-2 text-left text-sm text-[#95A099]"
+                      title={lang.uiNote}
+                    >
+                      <div className="flex items-center gap-2.5">
+                        <span className="font-mono-num w-6 text-xs font-medium text-[#A4AEA8]">
+                          {lang.shortLabel}
+                        </span>
+                        <div>
+                          <div className="flex items-center gap-1.5">
+                            <span>{lang.nativeName}</span>
+                            <span className="rounded-full bg-[#F3EEE5] px-1.5 py-0.5 text-[10px] font-medium text-[#7C867F]">
+                              Soon
+                            </span>
+                          </div>
+                          <div className="text-[11px] text-[#A2ACA6]">
+                            {lang.name} · {lang.alphabet.length} letters ready
+                          </div>
+                        </div>
+                      </div>
+                      <Lock className="h-3.5 w-3.5 text-[#C1C8C3]" />
+                    </div>
+                  ))}
+                </>
+              )}
             </div>
           )}
         </div>

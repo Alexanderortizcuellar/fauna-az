@@ -58,6 +58,8 @@ const PLACEHOLDERS: Record<ActiveLanguageCode, (letter: string | null) => string
   es: (l) => (l ? `Escribe un animal con ${l}…` : 'Escribe cualquier animal en español…'),
   fr: (l) => (l ? `Saisissez un animal commençant par ${l}…` : 'Saisissez un animal en français…'),
   de: (l) => (l ? `Gib ein Tier mit ${l} ein…` : 'Gib ein Tier auf Deutsch ein…'),
+  ru: (l) => (l ? `Введите животное на букву «${l}»…` : 'Введите любое животное на русском…'),
+  el: (l) => (l ? `Γράψτε ένα ζώο από «${l}»…` : 'Γράψτε οποιοδήποτε ζώο στα ελληνικά…'),
 };
 
 interface FeedbackState {
@@ -375,7 +377,8 @@ export function ChallengeView({
             </span>
           </div>
           <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[#1D2A23] sm:text-4xl">
-            How many animals can you name from A to Z?
+            How many animals can you name from {index.alphabet[0]} to{' '}
+            {index.alphabet[index.alphabet.length - 1]}?
           </h1>
           <p className="mx-auto mt-2.5 max-w-xl text-sm leading-relaxed text-[#56635B] sm:text-base">
             Name authentic common animals alphabetically — base names only like{' '}

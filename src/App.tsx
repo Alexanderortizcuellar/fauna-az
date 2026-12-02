@@ -90,10 +90,10 @@ export function App() {
       <footer className="border-t border-[#EAE3D7] bg-[#FAF7F2]/80 py-5 text-center text-xs text-[#828E86]">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 sm:px-6">
           <span>
-            Fauna A–Z · Curated base animal names across English, Spanish, French &amp; German
+            Fauna A–Z · Curated base animal names across 6 languages &amp; 3 scripts
           </span>
           <span className="font-mono-num text-[11px] text-[#9AA59E]">
-            {languageIndex?.totalAnimals ?? 605} entries · EN / ES / FR / DE · RU &amp; EL ready
+            {languageIndex?.totalAnimals ?? 605} entries · EN / ES / FR / DE / RU / EL
           </span>
         </div>
       </footer>

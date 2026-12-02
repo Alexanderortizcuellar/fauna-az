@@ -8,13 +8,13 @@ A multilingual alphabetical animal challenge and curated naturalist reference at
 ## Features
 
 - **605 Curated Base Animals** — Common animal names only (e.g., *anaconda* instead of *green anaconda*, *gorilla* instead of *black gorilla*, *bear* instead of *brown/polar bear*), spanning mammals, birds, reptiles, amphibians, fish, and invertebrates.
-- **4 Active Languages (+ 2 Ready to Expand)** — Full A–Z coverage in **English**, **Spanish** (including **Ñ**), **French**, and **German**, with dynamic letter re-indexing per language (e.g., *ant* under **A** in English, *hormiga* under **H** in Spanish, *fourmi* under **F** in French, *Ameise* under **A** in German). Alphabet tables and script handling are already configured for **Russian (`ru`)** and **Greek (`el`)**.
-- **Tolerant Multilingual Matching** — Accent-insensitive, case-insensitive, handles ligatures (`œ`, `ß`), German umlaut digraphs (`ae`/`oe`/`ue`), and regional/common synonyms (e.g., `hippo` → *Hippopotamus*, `alacran` → *Escorpión*, `aguila` → *Águila*).
+- **6 Active Languages Across 3 Scripts** — Complete alphabet coverage in **English** (A–Z), **Spanish** (A–Z + Ñ), **French** (A–Z), **German** (A–Z), **Russian** (А–Я, 29 playable starting letters including Ё), and **Greek** (Α–Ω, all 24 letters), with dynamic letter re-indexing per language.
+- **Tolerant Multilingual Matching** — Accent- and tonos-insensitive, case-insensitive, handles ligatures (`œ`, `ß`), German umlaut digraphs (`ae`/`oe`/`ue`), Russian `ё`/`е` equivalence, Greek final sigma (`ς`/`σ`), and regional/common synonyms (e.g., `hippo` → *Hippopotamus*, `alacran` → *Escorpión*, `еж` → *Ёж*, `αρκουδα` → *Αρκούδα*).
 - **Three Challenge Modes + Timer**
-  - **A → Z Alphabet Run** — Move alphabetically through every letter naming as many animals as you can (with an optional auto-advance toggle for 1-per-letter speedruns).
+  - **Alphabet Run** — Move alphabetically through every letter naming as many animals as you can (with an optional auto-advance toggle for 1-per-letter speedruns).
   - **Single Letter Blitz** — Pick any letter (or Random) and name as many animals for that letter as possible before time runs out.
-  - **Open Alphabet** — Name any animal in any order and watch your A–Z board fill up automatically.
-- **Multilingual Animal Atlas** — Search across all four languages at once, filter by taxonomic category or letter, and browse progressively loaded cards.
+  - **Open Alphabet** — Name any animal in any order and watch your alphabet board fill up automatically.
+- **Multilingual Animal Atlas** — Search across all six languages at once, filter by taxonomic category or letter, and browse progressively loaded cards.
 
 ## Dataset Organization
 
@@ -30,18 +30,14 @@ Each entry follows this schema:
     "en": { "name": "Hedgehog" },
     "es": { "name": "Erizo" },
     "fr": { "name": "Hérisson" },
-    "de": { "name": "Igel" }
+    "de": { "name": "Igel" },
+    "ru": { "name": "Ёж", "aliases": ["Ёжик"] },
+    "el": { "name": "Σκαντζόχοιρος" }
   }
 }
 ```
 
 Optional `aliases` arrays per language accept everyday short forms or regional synonyms.
-
-### Adding Russian (`ru`) or Greek (`el`)
-
-1. Add `"ru"` or `"el"` translation objects (`{ "name": "...", "aliases": [...] }`) to entries in `public/data/animals.json`.
-2. Flip `available: true` for `ru` or `el` in [`src/data/languages.ts`](src/data/languages.ts) and add `ru`/`el` to `ActiveLanguageCode` in [`src/types/animal.ts`](src/types/animal.ts).
-3. Run `npm run validate:data` to verify full alphabet coverage and zero duplicates.
 
 ## Development
 
@@ -55,7 +51,7 @@ npm run dev
 - `npm run dev` — Start the Vite development server
 - `npm run build` — Type-check and build the production bundle into `dist/`
 - `npm run preview` — Preview the production build locally
-- `npm run validate:data` — Validate `public/data/animals.json` (duplicates, missing letters, naming policy)
+- `npm run validate:data` — Validate `public/data/animals.json` across all 6 languages (duplicates, missing letters, script purity, naming policy)
 
 ## Deployment
 

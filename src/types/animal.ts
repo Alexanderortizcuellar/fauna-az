@@ -1,6 +1,5 @@
-export type ActiveLanguageCode = 'en' | 'es' | 'fr' | 'de';
-export type PlannedLanguageCode = 'ru' | 'el';
-export type LanguageCode = ActiveLanguageCode | PlannedLanguageCode;
+export type ActiveLanguageCode = 'en' | 'es' | 'fr' | 'de' | 'ru' | 'el';
+export type LanguageCode = ActiveLanguageCode;
 
 export type AnimalCategory =
   | 'mammal'
@@ -21,8 +20,7 @@ export interface AnimalEntry {
   /** Stable English-derived slug ID */
   id: string;
   category: AnimalCategory;
-  translations: Record<ActiveLanguageCode, AnimalTranslation> &
-    Partial<Record<PlannedLanguageCode, AnimalTranslation>>;
+  translations: Record<ActiveLanguageCode, AnimalTranslation>;
 }
 
 export interface LanguageConfig {
@@ -33,7 +31,7 @@ export interface LanguageConfig {
   script: 'latin' | 'cyrillic' | 'greek';
   alphabet: string[];
   available: boolean;
-  /** Letters with diacritics that remain their own distinct alphabet letter (e.g. Ñ in Spanish) */
+  /** Letters with diacritics that remain their own distinct alphabet letter (e.g. Ñ in Spanish, Ё in Russian) */
   distinctDiacriticLetters?: string[];
   uiNote?: string;
 }

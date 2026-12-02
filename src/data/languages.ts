@@ -10,8 +10,9 @@ const SPANISH_ALPHABET = [
   'N', 'Ñ', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z',
 ];
 
+// 29 playable Russian starting letters (excludes Ъ, Ы, Ь, and Й which do not start base animal names)
 const RUSSIAN_ALPHABET = [
-  'А', 'Б', 'В', 'Г', 'Д', 'Е', 'Ё', 'Ж', 'З', 'И', 'Й', 'К', 'Л', 'М',
+  'А', 'Б', 'В', 'Г', 'Д', 'Е', 'Ё', 'Ж', 'З', 'И', 'К', 'Л', 'М',
   'Н', 'О', 'П', 'Р', 'С', 'Т', 'У', 'Ф', 'Х', 'Ц', 'Ч', 'Ш', 'Щ', 'Э', 'Ю', 'Я',
 ];
 
@@ -65,8 +66,8 @@ export const LANGUAGES: LanguageConfig[] = [
     shortLabel: 'RU',
     script: 'cyrillic',
     alphabet: RUSSIAN_ALPHABET,
-    available: false,
-    uiNote: 'Cyrillic alphabet configured — ready for vocabulary pack',
+    distinctDiacriticLetters: ['Ё'],
+    available: true,
   },
   {
     code: 'el',
@@ -75,8 +76,7 @@ export const LANGUAGES: LanguageConfig[] = [
     shortLabel: 'EL',
     script: 'greek',
     alphabet: GREEK_ALPHABET,
-    available: false,
-    uiNote: 'Greek alphabet configured — ready for vocabulary pack',
+    available: true,
   },
 ];
 
@@ -131,5 +131,23 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Amphibie',
     fish: 'Fisch',
     invertebrate: 'Wirbelloses',
+  },
+  ru: {
+    all: 'Все',
+    mammal: 'Млекопитающее',
+    bird: 'Птица',
+    reptile: 'Рептилия',
+    amphibian: 'Амфибия',
+    fish: 'Рыба',
+    invertebrate: 'Беспозвоночное',
+  },
+  el: {
+    all: 'Όλα',
+    mammal: 'Θηλαστικό',
+    bird: 'Πτηνό',
+    reptile: 'Ερπετό',
+    amphibian: 'Αμφίβιο',
+    fish: 'Ψάρι',
+    invertebrate: 'Ασπόνδυλο',
   },
 };
