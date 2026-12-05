@@ -1,0 +1,8042 @@
+{
+  "meta": {
+    "name": "Fauna & Flora A–Z Curated Multilingual Fruits & Vegetables Dataset",
+    "version": "1.0.0",
+    "count": 270,
+    "activeLanguages": [
+      "en",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "el"
+    ],
+    "namingPolicy": "Base common produce names only; excludes color, cultivar, and variety prefixes."
+  },
+  "items": [
+    {
+      "id": "acai",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Acai",
+          "aliases": [
+            "Açaí"
+          ]
+        },
+        "es": {
+          "name": "Azaí",
+          "aliases": [
+            "Acai",
+            "Açaí"
+          ]
+        },
+        "fr": {
+          "name": "Açaï",
+          "aliases": [
+            "Acai"
+          ]
+        },
+        "de": {
+          "name": "Acai",
+          "aliases": [
+            "Açaí"
+          ]
+        },
+        "ru": {
+          "name": "Асаи"
+        },
+        "el": {
+          "name": "Ασαΐ"
+        }
+      }
+    },
+    {
+      "id": "acerola",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Acerola"
+        },
+        "es": {
+          "name": "Acerola"
+        },
+        "fr": {
+          "name": "Acérola"
+        },
+        "de": {
+          "name": "Acerola"
+        },
+        "ru": {
+          "name": "Ацерола"
+        },
+        "el": {
+          "name": "Ασερόλα"
+        }
+      }
+    },
+    {
+      "id": "ackee",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Ackee",
+          "aliases": [
+            "Akee"
+          ]
+        },
+        "es": {
+          "name": "Seso vegetal",
+          "aliases": [
+            "Ackee",
+            "Akí"
+          ]
+        },
+        "fr": {
+          "name": "Aki",
+          "aliases": [
+            "Ackee"
+          ]
+        },
+        "de": {
+          "name": "Akee",
+          "aliases": [
+            "Ackee"
+          ]
+        },
+        "ru": {
+          "name": "Аки"
+        },
+        "el": {
+          "name": "Άκι"
+        }
+      }
+    },
+    {
+      "id": "alfalfa",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Alfalfa",
+          "aliases": [
+            "Lucerne"
+          ]
+        },
+        "es": {
+          "name": "Alfalfa"
+        },
+        "fr": {
+          "name": "Luzerne",
+          "aliases": [
+            "Alfalfa"
+          ]
+        },
+        "de": {
+          "name": "Luzerne",
+          "aliases": [
+            "Alfalfa"
+          ]
+        },
+        "ru": {
+          "name": "Люцерна"
+        },
+        "el": {
+          "name": "Μηδική",
+          "aliases": [
+            "Αλφάλφα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "allspice",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Allspice",
+          "aliases": [
+            "Pimento"
+          ]
+        },
+        "es": {
+          "name": "Pimienta de Jamaica"
+        },
+        "fr": {
+          "name": "Piment de la Jamaïque",
+          "aliases": [
+            "Quatre-épices"
+          ]
+        },
+        "de": {
+          "name": "Piment"
+        },
+        "ru": {
+          "name": "Душистый перец",
+          "aliases": [
+            "Пимента"
+          ]
+        },
+        "el": {
+          "name": "Μπαχάρι"
+        }
+      }
+    },
+    {
+      "id": "aloe",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Aloe",
+          "aliases": [
+            "Aloe vera"
+          ]
+        },
+        "es": {
+          "name": "Aloe",
+          "aliases": [
+            "Sábila",
+            "Aloe vera"
+          ]
+        },
+        "fr": {
+          "name": "Aloès",
+          "aliases": [
+            "Aloe vera"
+          ]
+        },
+        "de": {
+          "name": "Aloe",
+          "aliases": [
+            "Aloe vera"
+          ]
+        },
+        "ru": {
+          "name": "Алоэ"
+        },
+        "el": {
+          "name": "Αλόη"
+        }
+      }
+    },
+    {
+      "id": "amaranth",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Amaranth"
+        },
+        "es": {
+          "name": "Amaranto",
+          "aliases": [
+            "Bledo",
+            "Quelite"
+          ]
+        },
+        "fr": {
+          "name": "Amarante"
+        },
+        "de": {
+          "name": "Amarant",
+          "aliases": [
+            "Amaranth"
+          ]
+        },
+        "ru": {
+          "name": "Амарант",
+          "aliases": [
+            "Щирица"
+          ]
+        },
+        "el": {
+          "name": "Βλίτο",
+          "aliases": [
+            "Αμάραντος"
+          ]
+        }
+      }
+    },
+    {
+      "id": "amla",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Amla"
+        },
+        "es": {
+          "name": "Amla"
+        },
+        "fr": {
+          "name": "Amla"
+        },
+        "de": {
+          "name": "Amla"
+        },
+        "ru": {
+          "name": "Амла"
+        },
+        "el": {
+          "name": "Άμλα"
+        }
+      }
+    },
+    {
+      "id": "angelica",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Angelica"
+        },
+        "es": {
+          "name": "Angélica"
+        },
+        "fr": {
+          "name": "Angélique"
+        },
+        "de": {
+          "name": "Engelwurz",
+          "aliases": [
+            "Angelika"
+          ]
+        },
+        "ru": {
+          "name": "Дягиль"
+        },
+        "el": {
+          "name": "Αγγελική"
+        }
+      }
+    },
+    {
+      "id": "anise",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Anise"
+        },
+        "es": {
+          "name": "Anís"
+        },
+        "fr": {
+          "name": "Anis"
+        },
+        "de": {
+          "name": "Anis"
+        },
+        "ru": {
+          "name": "Анис"
+        },
+        "el": {
+          "name": "Γλυκάνισος"
+        }
+      }
+    },
+    {
+      "id": "apple",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Apple"
+        },
+        "es": {
+          "name": "Manzana"
+        },
+        "fr": {
+          "name": "Pomme"
+        },
+        "de": {
+          "name": "Apfel"
+        },
+        "ru": {
+          "name": "Яблоко"
+        },
+        "el": {
+          "name": "Μήλο"
+        }
+      }
+    },
+    {
+      "id": "apricot",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Apricot"
+        },
+        "es": {
+          "name": "Albaricoque",
+          "aliases": [
+            "Damasco",
+            "Chabacano"
+          ]
+        },
+        "fr": {
+          "name": "Abricot"
+        },
+        "de": {
+          "name": "Aprikose",
+          "aliases": [
+            "Marille"
+          ]
+        },
+        "ru": {
+          "name": "Абрикос"
+        },
+        "el": {
+          "name": "Βερίκοκο"
+        }
+      }
+    },
+    {
+      "id": "aronia",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Aronia",
+          "aliases": [
+            "Chokeberry"
+          ]
+        },
+        "es": {
+          "name": "Aronia"
+        },
+        "fr": {
+          "name": "Aronia",
+          "aliases": [
+            "Aronie"
+          ]
+        },
+        "de": {
+          "name": "Aronia",
+          "aliases": [
+            "Apfelbeere"
+          ]
+        },
+        "ru": {
+          "name": "Арония",
+          "aliases": [
+            "Черноплодная рябина"
+          ]
+        },
+        "el": {
+          "name": "Αρώνια"
+        }
+      }
+    },
+    {
+      "id": "arrowroot",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Arrowroot"
+        },
+        "es": {
+          "name": "Arrurruz",
+          "aliases": [
+            "Maranta"
+          ]
+        },
+        "fr": {
+          "name": "Arrow-root",
+          "aliases": [
+            "Marante"
+          ]
+        },
+        "de": {
+          "name": "Pfeilwurz"
+        },
+        "ru": {
+          "name": "Арроурут",
+          "aliases": [
+            "Маранта"
+          ]
+        },
+        "el": {
+          "name": "Αραρούτι"
+        }
+      }
+    },
+    {
+      "id": "artichoke",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Artichoke"
+        },
+        "es": {
+          "name": "Alcachofa",
+          "aliases": [
+            "Alcaucil"
+          ]
+        },
+        "fr": {
+          "name": "Artichaut"
+        },
+        "de": {
+          "name": "Artischocke"
+        },
+        "ru": {
+          "name": "Артишок"
+        },
+        "el": {
+          "name": "Αγκινάρα"
+        }
+      }
+    },
+    {
+      "id": "arugula",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Arugula",
+          "aliases": [
+            "Rocket",
+            "Roquette"
+          ]
+        },
+        "es": {
+          "name": "Rúcula",
+          "aliases": [
+            "Arúgula"
+          ]
+        },
+        "fr": {
+          "name": "Roquette"
+        },
+        "de": {
+          "name": "Rucola",
+          "aliases": [
+            "Rauke"
+          ]
+        },
+        "ru": {
+          "name": "Руккола",
+          "aliases": [
+            "Рукола"
+          ]
+        },
+        "el": {
+          "name": "Ρόκα"
+        }
+      }
+    },
+    {
+      "id": "asparagus",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Asparagus"
+        },
+        "es": {
+          "name": "Espárrago"
+        },
+        "fr": {
+          "name": "Asperge"
+        },
+        "de": {
+          "name": "Spargel"
+        },
+        "ru": {
+          "name": "Спаржа"
+        },
+        "el": {
+          "name": "Σπαράγγι"
+        }
+      }
+    },
+    {
+      "id": "atemoya",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Atemoya"
+        },
+        "es": {
+          "name": "Atemoya"
+        },
+        "fr": {
+          "name": "Atémoya"
+        },
+        "de": {
+          "name": "Atemoya"
+        },
+        "ru": {
+          "name": "Атемойя"
+        },
+        "el": {
+          "name": "Ατεμόγια"
+        }
+      }
+    },
+    {
+      "id": "avocado",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Avocado"
+        },
+        "es": {
+          "name": "Aguacate",
+          "aliases": [
+            "Palta"
+          ]
+        },
+        "fr": {
+          "name": "Avocat"
+        },
+        "de": {
+          "name": "Avocado"
+        },
+        "ru": {
+          "name": "Авокадо"
+        },
+        "el": {
+          "name": "Αβοκάντο"
+        }
+      }
+    },
+    {
+      "id": "bamboo-shoot",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Bamboo shoot",
+          "aliases": [
+            "Bamboo"
+          ]
+        },
+        "es": {
+          "name": "Brote de bambú",
+          "aliases": [
+            "Bambú"
+          ]
+        },
+        "fr": {
+          "name": "Pousse de bambou",
+          "aliases": [
+            "Bambou"
+          ]
+        },
+        "de": {
+          "name": "Bambussprosse",
+          "aliases": [
+            "Bambus"
+          ]
+        },
+        "ru": {
+          "name": "Побег бамбука",
+          "aliases": [
+            "Бамбук"
+          ]
+        },
+        "el": {
+          "name": "Βλαστός μπαμπού",
+          "aliases": [
+            "Μπαμπού"
+          ]
+        }
+      }
+    },
+    {
+      "id": "banana",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Banana"
+        },
+        "es": {
+          "name": "Plátano",
+          "aliases": [
+            "Banana",
+            "Banano",
+            "Guineo"
+          ]
+        },
+        "fr": {
+          "name": "Banane"
+        },
+        "de": {
+          "name": "Banane"
+        },
+        "ru": {
+          "name": "Банан"
+        },
+        "el": {
+          "name": "Μπανάνα"
+        }
+      }
+    },
+    {
+      "id": "baobab",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Baobab"
+        },
+        "es": {
+          "name": "Baobab"
+        },
+        "fr": {
+          "name": "Baobab",
+          "aliases": [
+            "Pain de singe"
+          ]
+        },
+        "de": {
+          "name": "Baobab",
+          "aliases": [
+            "Affenbrot"
+          ]
+        },
+        "ru": {
+          "name": "Баобаб"
+        },
+        "el": {
+          "name": "Μπαομπάμπ"
+        }
+      }
+    },
+    {
+      "id": "barberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Barberry"
+        },
+        "es": {
+          "name": "Agracejo"
+        },
+        "fr": {
+          "name": "Épine-vinette"
+        },
+        "de": {
+          "name": "Berberitze"
+        },
+        "ru": {
+          "name": "Барбарис"
+        },
+        "el": {
+          "name": "Βερβερίδα"
+        }
+      }
+    },
+    {
+      "id": "basil",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Basil"
+        },
+        "es": {
+          "name": "Albahaca"
+        },
+        "fr": {
+          "name": "Basilic"
+        },
+        "de": {
+          "name": "Basilikum"
+        },
+        "ru": {
+          "name": "Базилик"
+        },
+        "el": {
+          "name": "Βασιλικός"
+        }
+      }
+    },
+    {
+      "id": "bay-leaf",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Bay leaf",
+          "aliases": [
+            "Laurel"
+          ]
+        },
+        "es": {
+          "name": "Laurel"
+        },
+        "fr": {
+          "name": "Laurier"
+        },
+        "de": {
+          "name": "Lorbeer",
+          "aliases": [
+            "Lorbeerblatt"
+          ]
+        },
+        "ru": {
+          "name": "Лавр",
+          "aliases": [
+            "Лавровый лист"
+          ]
+        },
+        "el": {
+          "name": "Δάφνη"
+        }
+      }
+    },
+    {
+      "id": "bean",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Bean"
+        },
+        "es": {
+          "name": "Frijol",
+          "aliases": [
+            "Judía",
+            "Alubia",
+            "Poroto",
+            "Habichuela"
+          ]
+        },
+        "fr": {
+          "name": "Haricot"
+        },
+        "de": {
+          "name": "Bohne"
+        },
+        "ru": {
+          "name": "Фасоль"
+        },
+        "el": {
+          "name": "Φασόλι"
+        }
+      }
+    },
+    {
+      "id": "beet",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Beet",
+          "aliases": [
+            "Beetroot"
+          ]
+        },
+        "es": {
+          "name": "Remolacha",
+          "aliases": [
+            "Betabel",
+            "Betarraga"
+          ]
+        },
+        "fr": {
+          "name": "Betterave"
+        },
+        "de": {
+          "name": "Rote Bete",
+          "aliases": [
+            "Rübe",
+            "Rande"
+          ]
+        },
+        "ru": {
+          "name": "Свёкла",
+          "aliases": [
+            "Буряк"
+          ]
+        },
+        "el": {
+          "name": "Παντζάρι"
+        }
+      }
+    },
+    {
+      "id": "bergamot",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Bergamot"
+        },
+        "es": {
+          "name": "Bergamota"
+        },
+        "fr": {
+          "name": "Bergamote"
+        },
+        "de": {
+          "name": "Bergamotte"
+        },
+        "ru": {
+          "name": "Бергамот"
+        },
+        "el": {
+          "name": "Περγαμόντο"
+        }
+      }
+    },
+    {
+      "id": "bilberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Bilberry",
+          "aliases": [
+            "Whortleberry"
+          ]
+        },
+        "es": {
+          "name": "Mirtilo"
+        },
+        "fr": {
+          "name": "Myrtille"
+        },
+        "de": {
+          "name": "Heidelbeere"
+        },
+        "ru": {
+          "name": "Черника"
+        },
+        "el": {
+          "name": "Μύρτιλο"
+        }
+      }
+    },
+    {
+      "id": "bilimbi",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Bilimbi"
+        },
+        "es": {
+          "name": "Bilimbi",
+          "aliases": [
+            "Mimbro"
+          ]
+        },
+        "fr": {
+          "name": "Bilimbi"
+        },
+        "de": {
+          "name": "Bilimbi",
+          "aliases": [
+            "Gurkenbaumfrucht"
+          ]
+        },
+        "ru": {
+          "name": "Билимби"
+        },
+        "el": {
+          "name": "Μπιλίμπι"
+        }
+      }
+    },
+    {
+      "id": "bitter-melon",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Bitter melon",
+          "aliases": [
+            "Bitter gourd",
+            "Momordica"
+          ]
+        },
+        "es": {
+          "name": "Melón amargo",
+          "aliases": [
+            "Cundeamor",
+            "Momordica"
+          ]
+        },
+        "fr": {
+          "name": "Margose",
+          "aliases": [
+            "Melon amer"
+          ]
+        },
+        "de": {
+          "name": "Bittermelone",
+          "aliases": [
+            "Bittergurke"
+          ]
+        },
+        "ru": {
+          "name": "Момордика",
+          "aliases": [
+            "Горькая дыня"
+          ]
+        },
+        "el": {
+          "name": "Πικρό πεπόνι",
+          "aliases": [
+            "Μομόρντικα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "blackberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Blackberry",
+          "aliases": [
+            "Bramble"
+          ]
+        },
+        "es": {
+          "name": "Zarzamora",
+          "aliases": [
+            "Mora"
+          ]
+        },
+        "fr": {
+          "name": "Mûre"
+        },
+        "de": {
+          "name": "Brombeere"
+        },
+        "ru": {
+          "name": "Ежевика"
+        },
+        "el": {
+          "name": "Βατόμουρο"
+        }
+      }
+    },
+    {
+      "id": "blueberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Blueberry"
+        },
+        "es": {
+          "name": "Arándano"
+        },
+        "fr": {
+          "name": "Bleuet",
+          "aliases": [
+            "Myrtille américaine"
+          ]
+        },
+        "de": {
+          "name": "Blaubeere"
+        },
+        "ru": {
+          "name": "Голубика"
+        },
+        "el": {
+          "name": "Μύρτιλο καλλιεργημένο",
+          "aliases": [
+            "Μπλούμπερι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bok-choy",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Bok choy",
+          "aliases": [
+            "Pak choi"
+          ]
+        },
+        "es": {
+          "name": "Bok choy",
+          "aliases": [
+            "Pak choi"
+          ]
+        },
+        "fr": {
+          "name": "Bok choy",
+          "aliases": [
+            "Pak choï"
+          ]
+        },
+        "de": {
+          "name": "Pak Choi",
+          "aliases": [
+            "Bok Choy"
+          ]
+        },
+        "ru": {
+          "name": "Пак-чой",
+          "aliases": [
+            "Бок-чой"
+          ]
+        },
+        "el": {
+          "name": "Μποκ τσόι",
+          "aliases": [
+            "Πακ τσόι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "borage",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Borage"
+        },
+        "es": {
+          "name": "Borraja"
+        },
+        "fr": {
+          "name": "Bourrache"
+        },
+        "de": {
+          "name": "Borretsch"
+        },
+        "ru": {
+          "name": "Огуречная трава",
+          "aliases": [
+            "Бораго"
+          ]
+        },
+        "el": {
+          "name": "Μποράγκο",
+          "aliases": [
+            "Μπουράντζα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "boysenberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Boysenberry"
+        },
+        "es": {
+          "name": "Boysenberry",
+          "aliases": [
+            "Mora de Boysen"
+          ]
+        },
+        "fr": {
+          "name": "Mûre de Boysen",
+          "aliases": [
+            "Boysenberry"
+          ]
+        },
+        "de": {
+          "name": "Boysenbeere"
+        },
+        "ru": {
+          "name": "Бойзенова ягода"
+        },
+        "el": {
+          "name": "Μπόισενμπερι"
+        }
+      }
+    },
+    {
+      "id": "breadfruit",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Breadfruit"
+        },
+        "es": {
+          "name": "Fruta de pan",
+          "aliases": [
+            "Panapén"
+          ]
+        },
+        "fr": {
+          "name": "Fruit à pain"
+        },
+        "de": {
+          "name": "Brotfrucht"
+        },
+        "ru": {
+          "name": "Хлебный плод"
+        },
+        "el": {
+          "name": "Αρτόκαρπος"
+        }
+      }
+    },
+    {
+      "id": "broccoli",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Broccoli"
+        },
+        "es": {
+          "name": "Brócoli",
+          "aliases": [
+            "Brécol"
+          ]
+        },
+        "fr": {
+          "name": "Brocoli"
+        },
+        "de": {
+          "name": "Brokkoli"
+        },
+        "ru": {
+          "name": "Брокколи"
+        },
+        "el": {
+          "name": "Μπρόκολο"
+        }
+      }
+    },
+    {
+      "id": "brussels-sprout",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Brussels sprout",
+          "aliases": [
+            "Brussels sprouts"
+          ]
+        },
+        "es": {
+          "name": "Col de Bruselas",
+          "aliases": [
+            "Repollito de Bruselas"
+          ]
+        },
+        "fr": {
+          "name": "Chou de Bruxelles"
+        },
+        "de": {
+          "name": "Rosenkohl"
+        },
+        "ru": {
+          "name": "Брюссельская капуста"
+        },
+        "el": {
+          "name": "Λαχανάκι Βρυξελλών"
+        }
+      }
+    },
+    {
+      "id": "burdock",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Burdock",
+          "aliases": [
+            "Gobo"
+          ]
+        },
+        "es": {
+          "name": "Bardana"
+        },
+        "fr": {
+          "name": "Bardane"
+        },
+        "de": {
+          "name": "Klette",
+          "aliases": [
+            "Klettenwurzel"
+          ]
+        },
+        "ru": {
+          "name": "Лопух",
+          "aliases": [
+            "Репейник"
+          ]
+        },
+        "el": {
+          "name": "Άρκτιο",
+          "aliases": [
+            "Κολλητσίδα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cabbage",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Cabbage"
+        },
+        "es": {
+          "name": "Repollo",
+          "aliases": [
+            "Col"
+          ]
+        },
+        "fr": {
+          "name": "Chou"
+        },
+        "de": {
+          "name": "Kohl",
+          "aliases": [
+            "Kraut"
+          ]
+        },
+        "ru": {
+          "name": "Капуста"
+        },
+        "el": {
+          "name": "Λάχανο"
+        }
+      }
+    },
+    {
+      "id": "cacao",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Cacao",
+          "aliases": [
+            "Cocoa"
+          ]
+        },
+        "es": {
+          "name": "Cacao"
+        },
+        "fr": {
+          "name": "Cacao"
+        },
+        "de": {
+          "name": "Kakao"
+        },
+        "ru": {
+          "name": "Какао"
+        },
+        "el": {
+          "name": "Κακάο"
+        }
+      }
+    },
+    {
+      "id": "calabash",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Calabash",
+          "aliases": [
+            "Bottle gourd"
+          ]
+        },
+        "es": {
+          "name": "Calabaza de peregrino",
+          "aliases": [
+            "Lagenaria",
+            "Porongo"
+          ]
+        },
+        "fr": {
+          "name": "Calebasse"
+        },
+        "de": {
+          "name": "Kalebasse",
+          "aliases": [
+            "Flaschenkürbis"
+          ]
+        },
+        "ru": {
+          "name": "Лагенария",
+          "aliases": [
+            "Горлянка"
+          ]
+        },
+        "el": {
+          "name": "Νεροκολόκυθο",
+          "aliases": [
+            "Καλαμπάς"
+          ]
+        }
+      }
+    },
+    {
+      "id": "calamansi",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Calamansi",
+          "aliases": [
+            "Calamondin"
+          ]
+        },
+        "es": {
+          "name": "Calamondín",
+          "aliases": [
+            "Calamansi"
+          ]
+        },
+        "fr": {
+          "name": "Calamondin",
+          "aliases": [
+            "Calamansi"
+          ]
+        },
+        "de": {
+          "name": "Calamondin",
+          "aliases": [
+            "Calamansi"
+          ]
+        },
+        "ru": {
+          "name": "Каламондин",
+          "aliases": [
+            "Каламанси"
+          ]
+        },
+        "el": {
+          "name": "Καλαμάνσι"
+        }
+      }
+    },
+    {
+      "id": "camu-camu",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Camu camu"
+        },
+        "es": {
+          "name": "Camu camu"
+        },
+        "fr": {
+          "name": "Camu-camu"
+        },
+        "de": {
+          "name": "Camu-Camu"
+        },
+        "ru": {
+          "name": "Каму-каму"
+        },
+        "el": {
+          "name": "Καμού καμού"
+        }
+      }
+    },
+    {
+      "id": "canistel",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Canistel"
+        },
+        "es": {
+          "name": "Canistel"
+        },
+        "fr": {
+          "name": "Canistel"
+        },
+        "de": {
+          "name": "Canistel"
+        },
+        "ru": {
+          "name": "Канистел"
+        },
+        "el": {
+          "name": "Κανιστέλ"
+        }
+      }
+    },
+    {
+      "id": "cantaloupe",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Cantaloupe",
+          "aliases": [
+            "Muskmelon"
+          ]
+        },
+        "es": {
+          "name": "Cantalupo"
+        },
+        "fr": {
+          "name": "Cantaloup"
+        },
+        "de": {
+          "name": "Cantaloupe",
+          "aliases": [
+            "Zuckermelone"
+          ]
+        },
+        "ru": {
+          "name": "Канталупа"
+        },
+        "el": {
+          "name": "Κανταλούπε"
+        }
+      }
+    },
+    {
+      "id": "caper",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Caper"
+        },
+        "es": {
+          "name": "Alcaparra"
+        },
+        "fr": {
+          "name": "Câpre"
+        },
+        "de": {
+          "name": "Kaper"
+        },
+        "ru": {
+          "name": "Каперс"
+        },
+        "el": {
+          "name": "Κάππαρη"
+        }
+      }
+    },
+    {
+      "id": "carambola",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Carambola",
+          "aliases": [
+            "Starfruit",
+            "Star fruit"
+          ]
+        },
+        "es": {
+          "name": "Carambola"
+        },
+        "fr": {
+          "name": "Carambole"
+        },
+        "de": {
+          "name": "Karambole",
+          "aliases": [
+            "Sternfrucht"
+          ]
+        },
+        "ru": {
+          "name": "Карамбола"
+        },
+        "el": {
+          "name": "Καραμπόλα"
+        }
+      }
+    },
+    {
+      "id": "caraway",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Caraway"
+        },
+        "es": {
+          "name": "Alcaravea"
+        },
+        "fr": {
+          "name": "Carvi"
+        },
+        "de": {
+          "name": "Kümmel"
+        },
+        "ru": {
+          "name": "Тмин"
+        },
+        "el": {
+          "name": "Κύμινο αγρό"
+        }
+      }
+    },
+    {
+      "id": "cardamom",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Cardamom"
+        },
+        "es": {
+          "name": "Cardamomo"
+        },
+        "fr": {
+          "name": "Cardamome"
+        },
+        "de": {
+          "name": "Kardamom"
+        },
+        "ru": {
+          "name": "Кардамон"
+        },
+        "el": {
+          "name": "Κάρδαμο",
+          "aliases": [
+            "Κακουλέ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cardoon",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Cardoon"
+        },
+        "es": {
+          "name": "Cardo"
+        },
+        "fr": {
+          "name": "Cardon"
+        },
+        "de": {
+          "name": "Karde",
+          "aliases": [
+            "Cardy"
+          ]
+        },
+        "ru": {
+          "name": "Кардон"
+        },
+        "el": {
+          "name": "Αγριαγκινάρα",
+          "aliases": [
+            "Κάρδος"
+          ]
+        }
+      }
+    },
+    {
+      "id": "carob",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Carob"
+        },
+        "es": {
+          "name": "Algarroba"
+        },
+        "fr": {
+          "name": "Caroube"
+        },
+        "de": {
+          "name": "Johannisbrot"
+        },
+        "ru": {
+          "name": "Кэроб",
+          "aliases": [
+            "Рожковое дерево"
+          ]
+        },
+        "el": {
+          "name": "Χαρούπι"
+        }
+      }
+    },
+    {
+      "id": "carrot",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Carrot"
+        },
+        "es": {
+          "name": "Zanahoria"
+        },
+        "fr": {
+          "name": "Carotte"
+        },
+        "de": {
+          "name": "Karotte",
+          "aliases": [
+            "Möhre",
+            "Mohrrübe"
+          ]
+        },
+        "ru": {
+          "name": "Морковь"
+        },
+        "el": {
+          "name": "Καρότο"
+        }
+      }
+    },
+    {
+      "id": "cassava",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Cassava",
+          "aliases": [
+            "Yuca",
+            "Manioc"
+          ]
+        },
+        "es": {
+          "name": "Yuca",
+          "aliases": [
+            "Mandioca",
+            "Casava"
+          ]
+        },
+        "fr": {
+          "name": "Manioc"
+        },
+        "de": {
+          "name": "Maniok",
+          "aliases": [
+            "Kassava"
+          ]
+        },
+        "ru": {
+          "name": "Маниока",
+          "aliases": [
+            "Кассава"
+          ]
+        },
+        "el": {
+          "name": "Κασάβα",
+          "aliases": [
+            "Μανιόκα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cauliflower",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Cauliflower"
+        },
+        "es": {
+          "name": "Coliflor"
+        },
+        "fr": {
+          "name": "Chou-fleur"
+        },
+        "de": {
+          "name": "Blumenkohl",
+          "aliases": [
+            "Karfiol"
+          ]
+        },
+        "ru": {
+          "name": "Цветная капуста"
+        },
+        "el": {
+          "name": "Κουνουπίδι"
+        }
+      }
+    },
+    {
+      "id": "celeriac",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Celeriac"
+        },
+        "es": {
+          "name": "Apionabo"
+        },
+        "fr": {
+          "name": "Céleri-rave"
+        },
+        "de": {
+          "name": "Knollensellerie"
+        },
+        "ru": {
+          "name": "Корневой сельдерей"
+        },
+        "el": {
+          "name": "Σεληνόριζα"
+        }
+      }
+    },
+    {
+      "id": "celery",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Celery"
+        },
+        "es": {
+          "name": "Apio"
+        },
+        "fr": {
+          "name": "Céleri"
+        },
+        "de": {
+          "name": "Sellerie"
+        },
+        "ru": {
+          "name": "Сельдерей"
+        },
+        "el": {
+          "name": "Σέλινο"
+        }
+      }
+    },
+    {
+      "id": "chard",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Chard",
+          "aliases": [
+            "Swiss chard"
+          ]
+        },
+        "es": {
+          "name": "Acelga"
+        },
+        "fr": {
+          "name": "Blette",
+          "aliases": [
+            "Bette"
+          ]
+        },
+        "de": {
+          "name": "Mangold"
+        },
+        "ru": {
+          "name": "Мангольд"
+        },
+        "el": {
+          "name": "Σέσκουλο"
+        }
+      }
+    },
+    {
+      "id": "chayote",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Chayote"
+        },
+        "es": {
+          "name": "Chayote",
+          "aliases": [
+            "Guatila",
+            "Tayota",
+            "Papa del aire"
+          ]
+        },
+        "fr": {
+          "name": "Chayote",
+          "aliases": [
+            "Christophine",
+            "Chouchou"
+          ]
+        },
+        "de": {
+          "name": "Chayote"
+        },
+        "ru": {
+          "name": "Чайот"
+        },
+        "el": {
+          "name": "Τσαγιότ"
+        }
+      }
+    },
+    {
+      "id": "cherimoya",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Cherimoya"
+        },
+        "es": {
+          "name": "Chirimoya"
+        },
+        "fr": {
+          "name": "Chérimole",
+          "aliases": [
+            "Chérimoya"
+          ]
+        },
+        "de": {
+          "name": "Cherimoya"
+        },
+        "ru": {
+          "name": "Черимойя"
+        },
+        "el": {
+          "name": "Τσεριμόγια"
+        }
+      }
+    },
+    {
+      "id": "cherry",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Cherry"
+        },
+        "es": {
+          "name": "Cereza",
+          "aliases": [
+            "Guinda"
+          ]
+        },
+        "fr": {
+          "name": "Cerise"
+        },
+        "de": {
+          "name": "Kirsche"
+        },
+        "ru": {
+          "name": "Вишня",
+          "aliases": [
+            "Черешня"
+          ]
+        },
+        "el": {
+          "name": "Κεράσι"
+        }
+      }
+    },
+    {
+      "id": "chervil",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Chervil"
+        },
+        "es": {
+          "name": "Perifollo"
+        },
+        "fr": {
+          "name": "Cerfeuil"
+        },
+        "de": {
+          "name": "Kerbel"
+        },
+        "ru": {
+          "name": "Кервель"
+        },
+        "el": {
+          "name": "Μυρώνι"
+        }
+      }
+    },
+    {
+      "id": "chickpea",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Chickpea",
+          "aliases": [
+            "Garbanzo"
+          ]
+        },
+        "es": {
+          "name": "Garbanzo"
+        },
+        "fr": {
+          "name": "Pois chiche"
+        },
+        "de": {
+          "name": "Kichererbse"
+        },
+        "ru": {
+          "name": "Нут"
+        },
+        "el": {
+          "name": "Ρεβίθι"
+        }
+      }
+    },
+    {
+      "id": "chicory",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Chicory"
+        },
+        "es": {
+          "name": "Achicoria"
+        },
+        "fr": {
+          "name": "Chicorée"
+        },
+        "de": {
+          "name": "Chicorée",
+          "aliases": [
+            "Wegwarte"
+          ]
+        },
+        "ru": {
+          "name": "Цикорий"
+        },
+        "el": {
+          "name": "Ραδίκι",
+          "aliases": [
+            "Κιχώριο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chili",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Chili",
+          "aliases": [
+            "Chilli",
+            "Chili pepper"
+          ]
+        },
+        "es": {
+          "name": "Chile",
+          "aliases": [
+            "Ají",
+            "Guindilla"
+          ]
+        },
+        "fr": {
+          "name": "Piment"
+        },
+        "de": {
+          "name": "Chili"
+        },
+        "ru": {
+          "name": "Чили",
+          "aliases": [
+            "Острый перец"
+          ]
+        },
+        "el": {
+          "name": "Τσίλι",
+          "aliases": [
+            "Καυτερή πιπεριά"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chive",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Chive",
+          "aliases": [
+            "Chives"
+          ]
+        },
+        "es": {
+          "name": "Cebollino",
+          "aliases": [
+            "Ciboulette"
+          ]
+        },
+        "fr": {
+          "name": "Ciboulette"
+        },
+        "de": {
+          "name": "Schnittlauch"
+        },
+        "ru": {
+          "name": "Шнитт-лук",
+          "aliases": [
+            "Скорода"
+          ]
+        },
+        "el": {
+          "name": "Σχοινόπρασο"
+        }
+      }
+    },
+    {
+      "id": "cilantro",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Cilantro",
+          "aliases": [
+            "Coriander"
+          ]
+        },
+        "es": {
+          "name": "Cilantro",
+          "aliases": [
+            "Culantro"
+          ]
+        },
+        "fr": {
+          "name": "Coriandre"
+        },
+        "de": {
+          "name": "Koriander"
+        },
+        "ru": {
+          "name": "Кинза",
+          "aliases": [
+            "Кориандр"
+          ]
+        },
+        "el": {
+          "name": "Κόλιανδρος"
+        }
+      }
+    },
+    {
+      "id": "citron",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Citron"
+        },
+        "es": {
+          "name": "Cidra"
+        },
+        "fr": {
+          "name": "Cédrat"
+        },
+        "de": {
+          "name": "Zitronatzitrone",
+          "aliases": [
+            "Zedrat"
+          ]
+        },
+        "ru": {
+          "name": "Цитрон"
+        },
+        "el": {
+          "name": "Κίτρο"
+        }
+      }
+    },
+    {
+      "id": "clementine",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Clementine"
+        },
+        "es": {
+          "name": "Clementina"
+        },
+        "fr": {
+          "name": "Clémentine"
+        },
+        "de": {
+          "name": "Clementine",
+          "aliases": [
+            "Klementine"
+          ]
+        },
+        "ru": {
+          "name": "Клементин"
+        },
+        "el": {
+          "name": "Κλημεντίνη"
+        }
+      }
+    },
+    {
+      "id": "cloudberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Cloudberry"
+        },
+        "es": {
+          "name": "Mora de los pantanos",
+          "aliases": [
+            "Camemoro"
+          ]
+        },
+        "fr": {
+          "name": "Plaquebière",
+          "aliases": [
+            "Chicouté"
+          ]
+        },
+        "de": {
+          "name": "Moltebeere"
+        },
+        "ru": {
+          "name": "Морошка"
+        },
+        "el": {
+          "name": "Κλάουντμπερι"
+        }
+      }
+    },
+    {
+      "id": "clove",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Clove"
+        },
+        "es": {
+          "name": "Clavo",
+          "aliases": [
+            "Clavo de olor"
+          ]
+        },
+        "fr": {
+          "name": "Clou de girofle",
+          "aliases": [
+            "Girofle"
+          ]
+        },
+        "de": {
+          "name": "Gewürznelke",
+          "aliases": [
+            "Nelke"
+          ]
+        },
+        "ru": {
+          "name": "Гвоздика"
+        },
+        "el": {
+          "name": "Γαρίφαλο"
+        }
+      }
+    },
+    {
+      "id": "coconut",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Coconut"
+        },
+        "es": {
+          "name": "Coco"
+        },
+        "fr": {
+          "name": "Noix de coco",
+          "aliases": [
+            "Coco"
+          ]
+        },
+        "de": {
+          "name": "Kokosnuss"
+        },
+        "ru": {
+          "name": "Кокос"
+        },
+        "el": {
+          "name": "Καρύδα"
+        }
+      }
+    },
+    {
+      "id": "collard",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Collard",
+          "aliases": [
+            "Collards",
+            "Collard greens"
+          ]
+        },
+        "es": {
+          "name": "Berza"
+        },
+        "fr": {
+          "name": "Chou cavalier"
+        },
+        "de": {
+          "name": "Blattkohl"
+        },
+        "ru": {
+          "name": "Листовая капуста"
+        },
+        "el": {
+          "name": "Λαχανίδα"
+        }
+      }
+    },
+    {
+      "id": "corn",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Corn",
+          "aliases": [
+            "Maize"
+          ]
+        },
+        "es": {
+          "name": "Maíz",
+          "aliases": [
+            "Choclo",
+            "Elote",
+            "Mazorca"
+          ]
+        },
+        "fr": {
+          "name": "Maïs"
+        },
+        "de": {
+          "name": "Mais"
+        },
+        "ru": {
+          "name": "Кукуруза"
+        },
+        "el": {
+          "name": "Καλαμπόκι"
+        }
+      }
+    },
+    {
+      "id": "cowpea",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Cowpea",
+          "aliases": [
+            "Black-eyed pea"
+          ]
+        },
+        "es": {
+          "name": "Caupí",
+          "aliases": [
+            "Frijol carita"
+          ]
+        },
+        "fr": {
+          "name": "Niébé",
+          "aliases": [
+            "Dolique"
+          ]
+        },
+        "de": {
+          "name": "Augenbohne"
+        },
+        "ru": {
+          "name": "Вигна"
+        },
+        "el": {
+          "name": "Μαυρομάτικο"
+        }
+      }
+    },
+    {
+      "id": "cranberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Cranberry"
+        },
+        "es": {
+          "name": "Arándano rojo"
+        },
+        "fr": {
+          "name": "Canneberge",
+          "aliases": [
+            "Atoca",
+            "Cranberry"
+          ]
+        },
+        "de": {
+          "name": "Preiselbeere amerikanisch",
+          "aliases": [
+            "Cranberry",
+            "Moosbeere"
+          ]
+        },
+        "ru": {
+          "name": "Клюква"
+        },
+        "el": {
+          "name": "Κράνμπερι"
+        }
+      }
+    },
+    {
+      "id": "cress",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Cress"
+        },
+        "es": {
+          "name": "Mastuerzo"
+        },
+        "fr": {
+          "name": "Cresson alénois"
+        },
+        "de": {
+          "name": "Kresse"
+        },
+        "ru": {
+          "name": "Кресс-салат"
+        },
+        "el": {
+          "name": "Κάρδαμο κήπου"
+        }
+      }
+    },
+    {
+      "id": "crowberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Crowberry"
+        },
+        "es": {
+          "name": "Camarina"
+        },
+        "fr": {
+          "name": "Camarine"
+        },
+        "de": {
+          "name": "Krähenbeere"
+        },
+        "ru": {
+          "name": "Водяника",
+          "aliases": [
+            "Шикша"
+          ]
+        },
+        "el": {
+          "name": "Έμπετρο"
+        }
+      }
+    },
+    {
+      "id": "cucumber",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Cucumber"
+        },
+        "es": {
+          "name": "Pepino"
+        },
+        "fr": {
+          "name": "Concombre"
+        },
+        "de": {
+          "name": "Gurke"
+        },
+        "ru": {
+          "name": "Огурец"
+        },
+        "el": {
+          "name": "Αγγούρι"
+        }
+      }
+    },
+    {
+      "id": "cumin",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Cumin"
+        },
+        "es": {
+          "name": "Comino"
+        },
+        "fr": {
+          "name": "Cumin"
+        },
+        "de": {
+          "name": "Kreuzkümmel"
+        },
+        "ru": {
+          "name": "Зира",
+          "aliases": [
+            "Кумин"
+          ]
+        },
+        "el": {
+          "name": "Κύμινο"
+        }
+      }
+    },
+    {
+      "id": "cupuacu",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Cupuaçu",
+          "aliases": [
+            "Cupuacu"
+          ]
+        },
+        "es": {
+          "name": "Copoazú",
+          "aliases": [
+            "Cupuazú"
+          ]
+        },
+        "fr": {
+          "name": "Cupuaçu"
+        },
+        "de": {
+          "name": "Cupuaçu"
+        },
+        "ru": {
+          "name": "Купуасу"
+        },
+        "el": {
+          "name": "Κουπουασού"
+        }
+      }
+    },
+    {
+      "id": "currant",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Currant"
+        },
+        "es": {
+          "name": "Grosella"
+        },
+        "fr": {
+          "name": "Groseille",
+          "aliases": [
+            "Cassis"
+          ]
+        },
+        "de": {
+          "name": "Johannisbeere"
+        },
+        "ru": {
+          "name": "Смородина"
+        },
+        "el": {
+          "name": "Φραγκοστάφυλο"
+        }
+      }
+    },
+    {
+      "id": "daikon",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Daikon"
+        },
+        "es": {
+          "name": "Daikon",
+          "aliases": [
+            "Nabo japonés"
+          ]
+        },
+        "fr": {
+          "name": "Daïkon",
+          "aliases": [
+            "Radis blanc"
+          ]
+        },
+        "de": {
+          "name": "Daikon",
+          "aliases": [
+            "Rettich"
+          ]
+        },
+        "ru": {
+          "name": "Дайкон"
+        },
+        "el": {
+          "name": "Νταϊκόν"
+        }
+      }
+    },
+    {
+      "id": "damson",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Damson"
+        },
+        "es": {
+          "name": "Endrina mayor",
+          "aliases": [
+            "Ciruela damascena"
+          ]
+        },
+        "fr": {
+          "name": "Quetsche",
+          "aliases": [
+            "Prune de Damas"
+          ]
+        },
+        "de": {
+          "name": "Zwetschge",
+          "aliases": [
+            "Damaszenerpflaume"
+          ]
+        },
+        "ru": {
+          "name": "Тернослива"
+        },
+        "el": {
+          "name": "Δαμάσκηνο Δαμασκού"
+        }
+      }
+    },
+    {
+      "id": "dandelion",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Dandelion"
+        },
+        "es": {
+          "name": "Diente de león"
+        },
+        "fr": {
+          "name": "Pissenlit"
+        },
+        "de": {
+          "name": "Löwenzahn"
+        },
+        "ru": {
+          "name": "Одуванчик"
+        },
+        "el": {
+          "name": "Ταραξάκο",
+          "aliases": [
+            "Πικραλίδα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "date",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Date"
+        },
+        "es": {
+          "name": "Dátil"
+        },
+        "fr": {
+          "name": "Datte"
+        },
+        "de": {
+          "name": "Dattel"
+        },
+        "ru": {
+          "name": "Финик"
+        },
+        "el": {
+          "name": "Χουρμάς"
+        }
+      }
+    },
+    {
+      "id": "dill",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Dill"
+        },
+        "es": {
+          "name": "Eneldo"
+        },
+        "fr": {
+          "name": "Aneth"
+        },
+        "de": {
+          "name": "Dill"
+        },
+        "ru": {
+          "name": "Укроп"
+        },
+        "el": {
+          "name": "Άνηθος"
+        }
+      }
+    },
+    {
+      "id": "dragon-fruit",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Dragon fruit",
+          "aliases": [
+            "Pitaya",
+            "Pitahaya"
+          ]
+        },
+        "es": {
+          "name": "Pitahaya",
+          "aliases": [
+            "Pitaya",
+            "Fruta del dragón"
+          ]
+        },
+        "fr": {
+          "name": "Pitaya",
+          "aliases": [
+            "Fruit du dragon"
+          ]
+        },
+        "de": {
+          "name": "Drachenfrucht",
+          "aliases": [
+            "Pitahaya"
+          ]
+        },
+        "ru": {
+          "name": "Питайя",
+          "aliases": [
+            "Питахайя",
+            "Драконий фрукт"
+          ]
+        },
+        "el": {
+          "name": "Πιτάγια",
+          "aliases": [
+            "Φρούτο του δράκου"
+          ]
+        }
+      }
+    },
+    {
+      "id": "durian",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Durian"
+        },
+        "es": {
+          "name": "Durián",
+          "aliases": [
+            "Durian"
+          ]
+        },
+        "fr": {
+          "name": "Durian"
+        },
+        "de": {
+          "name": "Durian"
+        },
+        "ru": {
+          "name": "Дуриан"
+        },
+        "el": {
+          "name": "Ντούριαν"
+        }
+      }
+    },
+    {
+      "id": "edamame",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Edamame"
+        },
+        "es": {
+          "name": "Edamame"
+        },
+        "fr": {
+          "name": "Edamame"
+        },
+        "de": {
+          "name": "Edamame"
+        },
+        "ru": {
+          "name": "Эдамаме"
+        },
+        "el": {
+          "name": "Ενταμάμε"
+        }
+      }
+    },
+    {
+      "id": "eggplant",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Eggplant",
+          "aliases": [
+            "Aubergine",
+            "Brinjal"
+          ]
+        },
+        "es": {
+          "name": "Berenjena"
+        },
+        "fr": {
+          "name": "Aubergine"
+        },
+        "de": {
+          "name": "Aubergine",
+          "aliases": [
+            "Melanzani"
+          ]
+        },
+        "ru": {
+          "name": "Баклажан"
+        },
+        "el": {
+          "name": "Μελιτζάνα"
+        }
+      }
+    },
+    {
+      "id": "elderberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Elderberry"
+        },
+        "es": {
+          "name": "Saúco",
+          "aliases": [
+            "Baya de saúco"
+          ]
+        },
+        "fr": {
+          "name": "Sureau",
+          "aliases": [
+            "Baie de sureau"
+          ]
+        },
+        "de": {
+          "name": "Holunderbeere",
+          "aliases": [
+            "Holunder"
+          ]
+        },
+        "ru": {
+          "name": "Бузина"
+        },
+        "el": {
+          "name": "Σαμπούκος",
+          "aliases": [
+            "Κουφοξυλιά"
+          ]
+        }
+      }
+    },
+    {
+      "id": "endive",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Endive"
+        },
+        "es": {
+          "name": "Endibia",
+          "aliases": [
+            "Endivia"
+          ]
+        },
+        "fr": {
+          "name": "Endive",
+          "aliases": [
+            "Chicon"
+          ]
+        },
+        "de": {
+          "name": "Endivie"
+        },
+        "ru": {
+          "name": "Эндивий"
+        },
+        "el": {
+          "name": "Αντίδι"
+        }
+      }
+    },
+    {
+      "id": "epazote",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Epazote"
+        },
+        "es": {
+          "name": "Epazote",
+          "aliases": [
+            "Paico"
+          ]
+        },
+        "fr": {
+          "name": "Épazote"
+        },
+        "de": {
+          "name": "Epazote"
+        },
+        "ru": {
+          "name": "Эпазот"
+        },
+        "el": {
+          "name": "Επαζότε"
+        }
+      }
+    },
+    {
+      "id": "escarole",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Escarole"
+        },
+        "es": {
+          "name": "Escarola"
+        },
+        "fr": {
+          "name": "Scarole"
+        },
+        "de": {
+          "name": "Eskariol"
+        },
+        "ru": {
+          "name": "Эскариол"
+        },
+        "el": {
+          "name": "Εσκαρόλ"
+        }
+      }
+    },
+    {
+      "id": "fava",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Fava",
+          "aliases": [
+            "Fava bean",
+            "Broad bean"
+          ]
+        },
+        "es": {
+          "name": "Haba"
+        },
+        "fr": {
+          "name": "Fève"
+        },
+        "de": {
+          "name": "Ackerbohne",
+          "aliases": [
+            "Saubohne",
+            "Dicke Bohne"
+          ]
+        },
+        "ru": {
+          "name": "Боб",
+          "aliases": [
+            "Конский боб"
+          ]
+        },
+        "el": {
+          "name": "Κουκί"
+        }
+      }
+    },
+    {
+      "id": "feijoa",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Feijoa"
+        },
+        "es": {
+          "name": "Feijoa",
+          "aliases": [
+            "Guayabo del Brasil"
+          ]
+        },
+        "fr": {
+          "name": "Feijoa"
+        },
+        "de": {
+          "name": "Feijoa"
+        },
+        "ru": {
+          "name": "Фейхоа"
+        },
+        "el": {
+          "name": "Φεϊχόα"
+        }
+      }
+    },
+    {
+      "id": "fennel",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Fennel"
+        },
+        "es": {
+          "name": "Hinojo"
+        },
+        "fr": {
+          "name": "Fenouil"
+        },
+        "de": {
+          "name": "Fenchel"
+        },
+        "ru": {
+          "name": "Фенхель"
+        },
+        "el": {
+          "name": "Μάραθος",
+          "aliases": [
+            "Φινόκιο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fenugreek",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Fenugreek"
+        },
+        "es": {
+          "name": "Fenogreco",
+          "aliases": [
+            "Alholva"
+          ]
+        },
+        "fr": {
+          "name": "Fenugrec"
+        },
+        "de": {
+          "name": "Bockshornklee"
+        },
+        "ru": {
+          "name": "Пажитник",
+          "aliases": [
+            "Шамбала"
+          ]
+        },
+        "el": {
+          "name": "Τριγωνέλλα",
+          "aliases": [
+            "Τσιμένι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fiddlehead",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Fiddlehead"
+        },
+        "es": {
+          "name": "Brote de helecho"
+        },
+        "fr": {
+          "name": "Tête-de-violon"
+        },
+        "de": {
+          "name": "Farnspitze"
+        },
+        "ru": {
+          "name": "Папоротник орляк",
+          "aliases": [
+            "Орляк"
+          ]
+        },
+        "el": {
+          "name": "Βλαστός φτέρης"
+        }
+      }
+    },
+    {
+      "id": "fig",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Fig"
+        },
+        "es": {
+          "name": "Higo",
+          "aliases": [
+            "Breva"
+          ]
+        },
+        "fr": {
+          "name": "Figue"
+        },
+        "de": {
+          "name": "Feige"
+        },
+        "ru": {
+          "name": "Инжир",
+          "aliases": [
+            "Фига",
+            "Смоква"
+          ]
+        },
+        "el": {
+          "name": "Σύκο"
+        }
+      }
+    },
+    {
+      "id": "galangal",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Galangal"
+        },
+        "es": {
+          "name": "Galanga"
+        },
+        "fr": {
+          "name": "Galanga"
+        },
+        "de": {
+          "name": "Galgant"
+        },
+        "ru": {
+          "name": "Галангал",
+          "aliases": [
+            "Калган"
+          ]
+        },
+        "el": {
+          "name": "Γκαλανγκάλ"
+        }
+      }
+    },
+    {
+      "id": "garlic",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Garlic"
+        },
+        "es": {
+          "name": "Ajo"
+        },
+        "fr": {
+          "name": "Ail"
+        },
+        "de": {
+          "name": "Knoblauch"
+        },
+        "ru": {
+          "name": "Чеснок"
+        },
+        "el": {
+          "name": "Σκόρδο"
+        }
+      }
+    },
+    {
+      "id": "ginger",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Ginger"
+        },
+        "es": {
+          "name": "Jengibre"
+        },
+        "fr": {
+          "name": "Gingembre"
+        },
+        "de": {
+          "name": "Ingwer"
+        },
+        "ru": {
+          "name": "Имбирь"
+        },
+        "el": {
+          "name": "Τζίντζερ",
+          "aliases": [
+            "Πιπερόριζα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "goji",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Goji",
+          "aliases": [
+            "Wolfberry",
+            "Goji berry"
+          ]
+        },
+        "es": {
+          "name": "Goji",
+          "aliases": [
+            "Baya de goji"
+          ]
+        },
+        "fr": {
+          "name": "Goji",
+          "aliases": [
+            "Baie de goji"
+          ]
+        },
+        "de": {
+          "name": "Goji",
+          "aliases": [
+            "Gojibeere",
+            "Wolfsbeere"
+          ]
+        },
+        "ru": {
+          "name": "Годжи",
+          "aliases": [
+            "Дереза"
+          ]
+        },
+        "el": {
+          "name": "Γκότζι",
+          "aliases": [
+            "Γκότζι μπέρι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gooseberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Gooseberry"
+        },
+        "es": {
+          "name": "Uva espina"
+        },
+        "fr": {
+          "name": "Groseille à maquereau"
+        },
+        "de": {
+          "name": "Stachelbeere"
+        },
+        "ru": {
+          "name": "Крыжовник"
+        },
+        "el": {
+          "name": "Φραγκοστάφυλο αγκαθωτό"
+        }
+      }
+    },
+    {
+      "id": "gourd",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Gourd"
+        },
+        "es": {
+          "name": "Calabacín botella",
+          "aliases": [
+            "Güiro"
+          ]
+        },
+        "fr": {
+          "name": "Gourde",
+          "aliases": [
+            "Courge"
+          ]
+        },
+        "de": {
+          "name": "Zierkürbis",
+          "aliases": [
+            "Kürbisgewächs"
+          ]
+        },
+        "ru": {
+          "name": "Тыква бутылочная"
+        },
+        "el": {
+          "name": "Κολοκύθα νερού"
+        }
+      }
+    },
+    {
+      "id": "granadilla",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Granadilla"
+        },
+        "es": {
+          "name": "Granadilla"
+        },
+        "fr": {
+          "name": "Grenadille"
+        },
+        "de": {
+          "name": "Granadilla"
+        },
+        "ru": {
+          "name": "Гранадилла"
+        },
+        "el": {
+          "name": "Γκραναντίλα"
+        }
+      }
+    },
+    {
+      "id": "grape",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Grape"
+        },
+        "es": {
+          "name": "Uva"
+        },
+        "fr": {
+          "name": "Raisin"
+        },
+        "de": {
+          "name": "Traube",
+          "aliases": [
+            "Weintraube"
+          ]
+        },
+        "ru": {
+          "name": "Виноград"
+        },
+        "el": {
+          "name": "Σταφύλι"
+        }
+      }
+    },
+    {
+      "id": "grapefruit",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Grapefruit"
+        },
+        "es": {
+          "name": "Pomelo",
+          "aliases": [
+            "Toronja"
+          ]
+        },
+        "fr": {
+          "name": "Pamplemousse"
+        },
+        "de": {
+          "name": "Grapefruit",
+          "aliases": [
+            "Pampelmuse"
+          ]
+        },
+        "ru": {
+          "name": "Грейпфрут"
+        },
+        "el": {
+          "name": "Γκρέιπφρουτ"
+        }
+      }
+    },
+    {
+      "id": "guava",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Guava"
+        },
+        "es": {
+          "name": "Guayaba"
+        },
+        "fr": {
+          "name": "Goyave"
+        },
+        "de": {
+          "name": "Guave"
+        },
+        "ru": {
+          "name": "Гуава"
+        },
+        "el": {
+          "name": "Γκουάβα"
+        }
+      }
+    },
+    {
+      "id": "hawthorn",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Hawthorn",
+          "aliases": [
+            "Haw"
+          ]
+        },
+        "es": {
+          "name": "Majuelo",
+          "aliases": [
+            "Espino blanco",
+            "Tejocote"
+          ]
+        },
+        "fr": {
+          "name": "Aubépine",
+          "aliases": [
+            "Cenelle"
+          ]
+        },
+        "de": {
+          "name": "Weißdorn"
+        },
+        "ru": {
+          "name": "Боярышник"
+        },
+        "el": {
+          "name": "Κράταιγος"
+        }
+      }
+    },
+    {
+      "id": "honeyberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Honeyberry",
+          "aliases": [
+            "Haskap"
+          ]
+        },
+        "es": {
+          "name": "Madreselva azul",
+          "aliases": [
+            "Haskap"
+          ]
+        },
+        "fr": {
+          "name": "Camerise"
+        },
+        "de": {
+          "name": "Maibeere",
+          "aliases": [
+            "Honigbeere"
+          ]
+        },
+        "ru": {
+          "name": "Жимолость"
+        },
+        "el": {
+          "name": "Χάσκαπ"
+        }
+      }
+    },
+    {
+      "id": "honeydew",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Honeydew"
+        },
+        "es": {
+          "name": "Melón verde",
+          "aliases": [
+            "Melón tuna"
+          ]
+        },
+        "fr": {
+          "name": "Melon miel"
+        },
+        "de": {
+          "name": "Honigmelone"
+        },
+        "ru": {
+          "name": "Медовая дыня"
+        },
+        "el": {
+          "name": "Μελοπέπονο"
+        }
+      }
+    },
+    {
+      "id": "horseradish",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Horseradish"
+        },
+        "es": {
+          "name": "Rábano picante"
+        },
+        "fr": {
+          "name": "Raifort"
+        },
+        "de": {
+          "name": "Meerrettich",
+          "aliases": [
+            "Kren"
+          ]
+        },
+        "ru": {
+          "name": "Хрен"
+        },
+        "el": {
+          "name": "Χρένο"
+        }
+      }
+    },
+    {
+      "id": "huckleberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Huckleberry"
+        },
+        "es": {
+          "name": "Huckleberry"
+        },
+        "fr": {
+          "name": "Airelle américaine",
+          "aliases": [
+            "Huckleberry"
+          ]
+        },
+        "de": {
+          "name": "Huckleberry"
+        },
+        "ru": {
+          "name": "Гекльберри"
+        },
+        "el": {
+          "name": "Χακλμπέρι"
+        }
+      }
+    },
+    {
+      "id": "hyssop",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Hyssop"
+        },
+        "es": {
+          "name": "Hisopo"
+        },
+        "fr": {
+          "name": "Hysope"
+        },
+        "de": {
+          "name": "Ysop"
+        },
+        "ru": {
+          "name": "Иссоп"
+        },
+        "el": {
+          "name": "Ύσσωπος"
+        }
+      }
+    },
+    {
+      "id": "ilama",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Ilama"
+        },
+        "es": {
+          "name": "Ilama"
+        },
+        "fr": {
+          "name": "Ilama"
+        },
+        "de": {
+          "name": "Ilama"
+        },
+        "ru": {
+          "name": "Илама"
+        },
+        "el": {
+          "name": "Ιλάμα"
+        }
+      }
+    },
+    {
+      "id": "jaboticaba",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Jaboticaba",
+          "aliases": [
+            "Jabuticaba"
+          ]
+        },
+        "es": {
+          "name": "Jaboticaba",
+          "aliases": [
+            "Yabuticaba"
+          ]
+        },
+        "fr": {
+          "name": "Jaboticaba"
+        },
+        "de": {
+          "name": "Jaboticaba"
+        },
+        "ru": {
+          "name": "Жаботикаба"
+        },
+        "el": {
+          "name": "Τζαμποτικάμπα"
+        }
+      }
+    },
+    {
+      "id": "jackfruit",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Jackfruit"
+        },
+        "es": {
+          "name": "Yaca",
+          "aliases": [
+            "Jaca"
+          ]
+        },
+        "fr": {
+          "name": "Jacquier",
+          "aliases": [
+            "Jaque"
+          ]
+        },
+        "de": {
+          "name": "Jackfrucht"
+        },
+        "ru": {
+          "name": "Джекфрут"
+        },
+        "el": {
+          "name": "Τζακφρούτ"
+        }
+      }
+    },
+    {
+      "id": "jambul",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Jambul",
+          "aliases": [
+            "Jamun",
+            "Jambolan"
+          ]
+        },
+        "es": {
+          "name": "Jambolán",
+          "aliases": [
+            "Yambul"
+          ]
+        },
+        "fr": {
+          "name": "Jamblon",
+          "aliases": [
+            "Jamelongue"
+          ]
+        },
+        "de": {
+          "name": "Jambul",
+          "aliases": [
+            "Jambolan"
+          ]
+        },
+        "ru": {
+          "name": "Джамболан"
+        },
+        "el": {
+          "name": "Τζαμπολάν"
+        }
+      }
+    },
+    {
+      "id": "jicama",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Jicama"
+        },
+        "es": {
+          "name": "Jícama"
+        },
+        "fr": {
+          "name": "Jicama",
+          "aliases": [
+            "Pois patate"
+          ]
+        },
+        "de": {
+          "name": "Yambohne",
+          "aliases": [
+            "Jicama"
+          ]
+        },
+        "ru": {
+          "name": "Хикама"
+        },
+        "el": {
+          "name": "Χικάμα"
+        }
+      }
+    },
+    {
+      "id": "jocote",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Jocote",
+          "aliases": [
+            "Hog plum"
+          ]
+        },
+        "es": {
+          "name": "Jocote",
+          "aliases": [
+            "Ciruela huesito",
+            "Jobo"
+          ]
+        },
+        "fr": {
+          "name": "Prune mombin",
+          "aliases": [
+            "Mombin"
+          ]
+        },
+        "de": {
+          "name": "Mombinpflaume",
+          "aliases": [
+            "Jocote"
+          ]
+        },
+        "ru": {
+          "name": "Момбин",
+          "aliases": [
+            "Хокоте"
+          ]
+        },
+        "el": {
+          "name": "Χοκότε"
+        }
+      }
+    },
+    {
+      "id": "jostaberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Jostaberry"
+        },
+        "es": {
+          "name": "Josta"
+        },
+        "fr": {
+          "name": "Caseille"
+        },
+        "de": {
+          "name": "Jostabeere"
+        },
+        "ru": {
+          "name": "Йошта"
+        },
+        "el": {
+          "name": "Γιόστα"
+        }
+      }
+    },
+    {
+      "id": "jujube",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Jujube"
+        },
+        "es": {
+          "name": "Azufaifa",
+          "aliases": [
+            "Jinjolero"
+          ]
+        },
+        "fr": {
+          "name": "Jujube"
+        },
+        "de": {
+          "name": "Jujube",
+          "aliases": [
+            "Brustbeere"
+          ]
+        },
+        "ru": {
+          "name": "Зизифус",
+          "aliases": [
+            "Унаби",
+            "Ююба"
+          ]
+        },
+        "el": {
+          "name": "Τζίτζιφο"
+        }
+      }
+    },
+    {
+      "id": "juniper",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Juniper",
+          "aliases": [
+            "Juniper berry"
+          ]
+        },
+        "es": {
+          "name": "Enebro"
+        },
+        "fr": {
+          "name": "Genièvre"
+        },
+        "de": {
+          "name": "Wacholder",
+          "aliases": [
+            "Wacholderbeere"
+          ]
+        },
+        "ru": {
+          "name": "Можжевельник"
+        },
+        "el": {
+          "name": "Άρκευθος",
+          "aliases": [
+            "Κέδρος"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kale",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Kale"
+        },
+        "es": {
+          "name": "Col rizada",
+          "aliases": [
+            "Kale"
+          ]
+        },
+        "fr": {
+          "name": "Chou kale",
+          "aliases": [
+            "Chou frisé"
+          ]
+        },
+        "de": {
+          "name": "Grünkohl"
+        },
+        "ru": {
+          "name": "Кейл",
+          "aliases": [
+            "Кудрявая капуста"
+          ]
+        },
+        "el": {
+          "name": "Κέιλ"
+        }
+      }
+    },
+    {
+      "id": "kiwano",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Kiwano",
+          "aliases": [
+            "Horned melon"
+          ]
+        },
+        "es": {
+          "name": "Kiwano"
+        },
+        "fr": {
+          "name": "Kiwano",
+          "aliases": [
+            "Métulon"
+          ]
+        },
+        "de": {
+          "name": "Kiwano",
+          "aliases": [
+            "Horngurke"
+          ]
+        },
+        "ru": {
+          "name": "Кивано"
+        },
+        "el": {
+          "name": "Κιβάνο"
+        }
+      }
+    },
+    {
+      "id": "kiwi",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Kiwi",
+          "aliases": [
+            "Kiwifruit"
+          ]
+        },
+        "es": {
+          "name": "Kiwi"
+        },
+        "fr": {
+          "name": "Kiwi"
+        },
+        "de": {
+          "name": "Kiwi"
+        },
+        "ru": {
+          "name": "Киви"
+        },
+        "el": {
+          "name": "Ακτινίδιο"
+        }
+      }
+    },
+    {
+      "id": "kohlrabi",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Kohlrabi"
+        },
+        "es": {
+          "name": "Colirrábano",
+          "aliases": [
+            "Colinabo"
+          ]
+        },
+        "fr": {
+          "name": "Chou-rave"
+        },
+        "de": {
+          "name": "Kohlrabi"
+        },
+        "ru": {
+          "name": "Кольраби"
+        },
+        "el": {
+          "name": "Γογγυλοκράμβη",
+          "aliases": [
+            "Κοχλράμπι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "komatsuna",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Komatsuna"
+        },
+        "es": {
+          "name": "Komatsuna"
+        },
+        "fr": {
+          "name": "Komatsuna"
+        },
+        "de": {
+          "name": "Komatsuna"
+        },
+        "ru": {
+          "name": "Комацуна"
+        },
+        "el": {
+          "name": "Κοματσούνα"
+        }
+      }
+    },
+    {
+      "id": "kumquat",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Kumquat"
+        },
+        "es": {
+          "name": "Kumquat",
+          "aliases": [
+            "Quinoto",
+            "Naranja china"
+          ]
+        },
+        "fr": {
+          "name": "Kumquat"
+        },
+        "de": {
+          "name": "Kumquat"
+        },
+        "ru": {
+          "name": "Кумкват"
+        },
+        "el": {
+          "name": "Κουμκουάτ"
+        }
+      }
+    },
+    {
+      "id": "langsat",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Langsat",
+          "aliases": [
+            "Lanzones"
+          ]
+        },
+        "es": {
+          "name": "Lanzón",
+          "aliases": [
+            "Langsat"
+          ]
+        },
+        "fr": {
+          "name": "Langsat"
+        },
+        "de": {
+          "name": "Langsat"
+        },
+        "ru": {
+          "name": "Лангсат"
+        },
+        "el": {
+          "name": "Λανγκσάτ"
+        }
+      }
+    },
+    {
+      "id": "lavender",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Lavender"
+        },
+        "es": {
+          "name": "Lavanda",
+          "aliases": [
+            "Espliego"
+          ]
+        },
+        "fr": {
+          "name": "Lavande"
+        },
+        "de": {
+          "name": "Lavendel"
+        },
+        "ru": {
+          "name": "Лаванда"
+        },
+        "el": {
+          "name": "Λεβάντα"
+        }
+      }
+    },
+    {
+      "id": "leek",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Leek"
+        },
+        "es": {
+          "name": "Puerro",
+          "aliases": [
+            "Poro"
+          ]
+        },
+        "fr": {
+          "name": "Poireau"
+        },
+        "de": {
+          "name": "Lauch",
+          "aliases": [
+            "Porree"
+          ]
+        },
+        "ru": {
+          "name": "Лук-порей",
+          "aliases": [
+            "Порей"
+          ]
+        },
+        "el": {
+          "name": "Πράσο"
+        }
+      }
+    },
+    {
+      "id": "lemon",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Lemon"
+        },
+        "es": {
+          "name": "Limón"
+        },
+        "fr": {
+          "name": "Citron"
+        },
+        "de": {
+          "name": "Zitrone"
+        },
+        "ru": {
+          "name": "Лимон"
+        },
+        "el": {
+          "name": "Λεμόνι"
+        }
+      }
+    },
+    {
+      "id": "lemongrass",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Lemongrass"
+        },
+        "es": {
+          "name": "Hierba limón",
+          "aliases": [
+            "Limoncillo",
+            "Zacate limón"
+          ]
+        },
+        "fr": {
+          "name": "Citronnelle"
+        },
+        "de": {
+          "name": "Zitronengras"
+        },
+        "ru": {
+          "name": "Лемонграсс",
+          "aliases": [
+            "Лимонная трава"
+          ]
+        },
+        "el": {
+          "name": "Λεμονόχορτο"
+        }
+      }
+    },
+    {
+      "id": "lentil",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Lentil"
+        },
+        "es": {
+          "name": "Lenteja"
+        },
+        "fr": {
+          "name": "Lentille"
+        },
+        "de": {
+          "name": "Linse"
+        },
+        "ru": {
+          "name": "Чечевица"
+        },
+        "el": {
+          "name": "Φακή"
+        }
+      }
+    },
+    {
+      "id": "lettuce",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Lettuce"
+        },
+        "es": {
+          "name": "Lechuga"
+        },
+        "fr": {
+          "name": "Laitue"
+        },
+        "de": {
+          "name": "Kopfsalat",
+          "aliases": [
+            "Salat"
+          ]
+        },
+        "ru": {
+          "name": "Салат",
+          "aliases": [
+            "Латук"
+          ]
+        },
+        "el": {
+          "name": "Μαρούλι"
+        }
+      }
+    },
+    {
+      "id": "lime",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Lime"
+        },
+        "es": {
+          "name": "Lima"
+        },
+        "fr": {
+          "name": "Citron vert",
+          "aliases": [
+            "Lime"
+          ]
+        },
+        "de": {
+          "name": "Limette"
+        },
+        "ru": {
+          "name": "Лайм"
+        },
+        "el": {
+          "name": "Λάιμ",
+          "aliases": [
+            "Μοσχολέμονο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lingonberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Lingonberry",
+          "aliases": [
+            "Cowberry"
+          ]
+        },
+        "es": {
+          "name": "Arándano encarnado",
+          "aliases": [
+            "Airela"
+          ]
+        },
+        "fr": {
+          "name": "Airelle"
+        },
+        "de": {
+          "name": "Preiselbeere"
+        },
+        "ru": {
+          "name": "Брусника"
+        },
+        "el": {
+          "name": "Κόκκινο μύρτιλο"
+        }
+      }
+    },
+    {
+      "id": "loganberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Loganberry"
+        },
+        "es": {
+          "name": "Mora de Logan",
+          "aliases": [
+            "Loganberry"
+          ]
+        },
+        "fr": {
+          "name": "Mûre de Logan",
+          "aliases": [
+            "Loganberry"
+          ]
+        },
+        "de": {
+          "name": "Loganbeere"
+        },
+        "ru": {
+          "name": "Логанова ягода"
+        },
+        "el": {
+          "name": "Λόγκανμπερι"
+        }
+      }
+    },
+    {
+      "id": "longan",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Longan"
+        },
+        "es": {
+          "name": "Longán",
+          "aliases": [
+            "Ojo de dragón"
+          ]
+        },
+        "fr": {
+          "name": "Longane"
+        },
+        "de": {
+          "name": "Longan"
+        },
+        "ru": {
+          "name": "Лонган"
+        },
+        "el": {
+          "name": "Λόνγκαν"
+        }
+      }
+    },
+    {
+      "id": "loquat",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Loquat"
+        },
+        "es": {
+          "name": "Níspero"
+        },
+        "fr": {
+          "name": "Nèfle du Japon",
+          "aliases": [
+            "Bibasse"
+          ]
+        },
+        "de": {
+          "name": "Wollmispel"
+        },
+        "ru": {
+          "name": "Мушмула японская"
+        },
+        "el": {
+          "name": "Μούσμουλο"
+        }
+      }
+    },
+    {
+      "id": "lotus-root",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Lotus root",
+          "aliases": [
+            "Lotus"
+          ]
+        },
+        "es": {
+          "name": "Raíz de loto"
+        },
+        "fr": {
+          "name": "Racine de lotus"
+        },
+        "de": {
+          "name": "Lotuswurzel"
+        },
+        "ru": {
+          "name": "Корень лотоса"
+        },
+        "el": {
+          "name": "Ρίζα λωτού"
+        }
+      }
+    },
+    {
+      "id": "lovage",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Lovage"
+        },
+        "es": {
+          "name": "Levístico",
+          "aliases": [
+            "Apio de monte"
+          ]
+        },
+        "fr": {
+          "name": "Livèche"
+        },
+        "de": {
+          "name": "Liebstöckel"
+        },
+        "ru": {
+          "name": "Любисток"
+        },
+        "el": {
+          "name": "Λεβιστικό"
+        }
+      }
+    },
+    {
+      "id": "lucuma",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Lucuma"
+        },
+        "es": {
+          "name": "Lúcuma"
+        },
+        "fr": {
+          "name": "Lucuma"
+        },
+        "de": {
+          "name": "Lucuma"
+        },
+        "ru": {
+          "name": "Лукума"
+        },
+        "el": {
+          "name": "Λούκουμα"
+        }
+      }
+    },
+    {
+      "id": "luffa",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Luffa",
+          "aliases": [
+            "Loofah"
+          ]
+        },
+        "es": {
+          "name": "Lufa",
+          "aliases": [
+            "Estropajo"
+          ]
+        },
+        "fr": {
+          "name": "Luffa"
+        },
+        "de": {
+          "name": "Luffa",
+          "aliases": [
+            "Schwammkürbis"
+          ]
+        },
+        "ru": {
+          "name": "Люффа"
+        },
+        "el": {
+          "name": "Λούφα"
+        }
+      }
+    },
+    {
+      "id": "lulo",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Lulo",
+          "aliases": [
+            "Naranjilla"
+          ]
+        },
+        "es": {
+          "name": "Lulo",
+          "aliases": [
+            "Naranjilla"
+          ]
+        },
+        "fr": {
+          "name": "Naranjille",
+          "aliases": [
+            "Lulo"
+          ]
+        },
+        "de": {
+          "name": "Lulo",
+          "aliases": [
+            "Naranjilla"
+          ]
+        },
+        "ru": {
+          "name": "Луло",
+          "aliases": [
+            "Наранхилла"
+          ]
+        },
+        "el": {
+          "name": "Λούλο"
+        }
+      }
+    },
+    {
+      "id": "lupin",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Lupin",
+          "aliases": [
+            "Lupini"
+          ]
+        },
+        "es": {
+          "name": "Altramuz",
+          "aliases": [
+            "Chocho",
+            "Lupino"
+          ]
+        },
+        "fr": {
+          "name": "Lupin"
+        },
+        "de": {
+          "name": "Lupine"
+        },
+        "ru": {
+          "name": "Люпин"
+        },
+        "el": {
+          "name": "Λούπινο"
+        }
+      }
+    },
+    {
+      "id": "lychee",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Lychee",
+          "aliases": [
+            "Litchi"
+          ]
+        },
+        "es": {
+          "name": "Lichi"
+        },
+        "fr": {
+          "name": "Litchi"
+        },
+        "de": {
+          "name": "Litschi"
+        },
+        "ru": {
+          "name": "Личи"
+        },
+        "el": {
+          "name": "Λίτσι"
+        }
+      }
+    },
+    {
+      "id": "maca",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Maca"
+        },
+        "es": {
+          "name": "Maca"
+        },
+        "fr": {
+          "name": "Maca"
+        },
+        "de": {
+          "name": "Maca"
+        },
+        "ru": {
+          "name": "Мака"
+        },
+        "el": {
+          "name": "Μάκα"
+        }
+      }
+    },
+    {
+      "id": "mache",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Mache",
+          "aliases": [
+            "Lamb's lettuce",
+            "Corn salad"
+          ]
+        },
+        "es": {
+          "name": "Canónigo"
+        },
+        "fr": {
+          "name": "Mâche"
+        },
+        "de": {
+          "name": "Feldsalat",
+          "aliases": [
+            "Vogerlsalat",
+            "Nüsslisalat"
+          ]
+        },
+        "ru": {
+          "name": "Валерианелла",
+          "aliases": [
+            "Корн-салат"
+          ]
+        },
+        "el": {
+          "name": "Βαλεριάνα σαλάτας",
+          "aliases": [
+            "Λυκοτρίβολο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "malanga",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Malanga",
+          "aliases": [
+            "Yautia"
+          ]
+        },
+        "es": {
+          "name": "Malanga",
+          "aliases": [
+            "Yautía",
+            "Ocumo"
+          ]
+        },
+        "fr": {
+          "name": "Malanga",
+          "aliases": [
+            "Chou caraïbe"
+          ]
+        },
+        "de": {
+          "name": "Malanga",
+          "aliases": [
+            "Tannia"
+          ]
+        },
+        "ru": {
+          "name": "Маланга"
+        },
+        "el": {
+          "name": "Μαλάνγκα"
+        }
+      }
+    },
+    {
+      "id": "mamey",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Mamey"
+        },
+        "es": {
+          "name": "Mamey"
+        },
+        "fr": {
+          "name": "Mamey",
+          "aliases": [
+            "Abricot-pays"
+          ]
+        },
+        "de": {
+          "name": "Mamey"
+        },
+        "ru": {
+          "name": "Мамей"
+        },
+        "el": {
+          "name": "Μαμέι"
+        }
+      }
+    },
+    {
+      "id": "mamoncillo",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Mamoncillo",
+          "aliases": [
+            "Genip",
+            "Quenepa"
+          ]
+        },
+        "es": {
+          "name": "Quenepa",
+          "aliases": [
+            "Mamoncillo",
+            "Mamón",
+            "Limoncillo"
+          ]
+        },
+        "fr": {
+          "name": "Quenette"
+        },
+        "de": {
+          "name": "Mamoncillo",
+          "aliases": [
+            "Honigbeere karibisch"
+          ]
+        },
+        "ru": {
+          "name": "Меликокка",
+          "aliases": [
+            "Мамонсильо"
+          ]
+        },
+        "el": {
+          "name": "Μαμονσίγιο"
+        }
+      }
+    },
+    {
+      "id": "mandarin",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Mandarin"
+        },
+        "es": {
+          "name": "Mandarina"
+        },
+        "fr": {
+          "name": "Mandarine"
+        },
+        "de": {
+          "name": "Mandarine"
+        },
+        "ru": {
+          "name": "Мандарин"
+        },
+        "el": {
+          "name": "Μανταρίνι"
+        }
+      }
+    },
+    {
+      "id": "mango",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Mango"
+        },
+        "es": {
+          "name": "Mango"
+        },
+        "fr": {
+          "name": "Mangue"
+        },
+        "de": {
+          "name": "Mango"
+        },
+        "ru": {
+          "name": "Манго"
+        },
+        "el": {
+          "name": "Μάνγκο"
+        }
+      }
+    },
+    {
+      "id": "mangosteen",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Mangosteen"
+        },
+        "es": {
+          "name": "Mangostán"
+        },
+        "fr": {
+          "name": "Mangoustan"
+        },
+        "de": {
+          "name": "Mangostane",
+          "aliases": [
+            "Mangostan"
+          ]
+        },
+        "ru": {
+          "name": "Мангостин",
+          "aliases": [
+            "Мангустин"
+          ]
+        },
+        "el": {
+          "name": "Μανγκοστίν"
+        }
+      }
+    },
+    {
+      "id": "marjoram",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Marjoram"
+        },
+        "es": {
+          "name": "Mejorana"
+        },
+        "fr": {
+          "name": "Marjolaine"
+        },
+        "de": {
+          "name": "Majoran"
+        },
+        "ru": {
+          "name": "Майоран"
+        },
+        "el": {
+          "name": "Μαντζουράνα"
+        }
+      }
+    },
+    {
+      "id": "medlar",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Medlar"
+        },
+        "es": {
+          "name": "Níspero europeo"
+        },
+        "fr": {
+          "name": "Nèfle"
+        },
+        "de": {
+          "name": "Mispel"
+        },
+        "ru": {
+          "name": "Мушмула"
+        },
+        "el": {
+          "name": "Μέσπιλο"
+        }
+      }
+    },
+    {
+      "id": "melon",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Melon"
+        },
+        "es": {
+          "name": "Melón"
+        },
+        "fr": {
+          "name": "Melon"
+        },
+        "de": {
+          "name": "Melone"
+        },
+        "ru": {
+          "name": "Дыня"
+        },
+        "el": {
+          "name": "Πεπόνι"
+        }
+      }
+    },
+    {
+      "id": "mint",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Mint",
+          "aliases": [
+            "Peppermint",
+            "Spearmint"
+          ]
+        },
+        "es": {
+          "name": "Menta",
+          "aliases": [
+            "Hierbabuena"
+          ]
+        },
+        "fr": {
+          "name": "Menthe"
+        },
+        "de": {
+          "name": "Minze",
+          "aliases": [
+            "Pfefferminze"
+          ]
+        },
+        "ru": {
+          "name": "Мята"
+        },
+        "el": {
+          "name": "Μέντα",
+          "aliases": [
+            "Δυόσμος"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mirabelle",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Mirabelle"
+        },
+        "es": {
+          "name": "Mirabel"
+        },
+        "fr": {
+          "name": "Mirabelle"
+        },
+        "de": {
+          "name": "Mirabelle"
+        },
+        "ru": {
+          "name": "Мирабель"
+        },
+        "el": {
+          "name": "Μιραμπέλ"
+        }
+      }
+    },
+    {
+      "id": "mizuna",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Mizuna"
+        },
+        "es": {
+          "name": "Mizuna"
+        },
+        "fr": {
+          "name": "Mizuna"
+        },
+        "de": {
+          "name": "Mizuna"
+        },
+        "ru": {
+          "name": "Мизуна"
+        },
+        "el": {
+          "name": "Μιζούνα"
+        }
+      }
+    },
+    {
+      "id": "moringa",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Moringa"
+        },
+        "es": {
+          "name": "Moringa"
+        },
+        "fr": {
+          "name": "Moringa"
+        },
+        "de": {
+          "name": "Moringa"
+        },
+        "ru": {
+          "name": "Моринга"
+        },
+        "el": {
+          "name": "Μορίνγκα"
+        }
+      }
+    },
+    {
+      "id": "mulberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Mulberry"
+        },
+        "es": {
+          "name": "Mora de morera",
+          "aliases": [
+            "Morera"
+          ]
+        },
+        "fr": {
+          "name": "Mûre de mûrier"
+        },
+        "de": {
+          "name": "Maulbeere"
+        },
+        "ru": {
+          "name": "Шелковица",
+          "aliases": [
+            "Тутовник"
+          ]
+        },
+        "el": {
+          "name": "Μούρο"
+        }
+      }
+    },
+    {
+      "id": "mung-bean",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Mung bean",
+          "aliases": [
+            "Mung"
+          ]
+        },
+        "es": {
+          "name": "Frijol mungo",
+          "aliases": [
+            "Mungo",
+            "Soja verde"
+          ]
+        },
+        "fr": {
+          "name": "Haricot mungo"
+        },
+        "de": {
+          "name": "Mungbohne"
+        },
+        "ru": {
+          "name": "Маш",
+          "aliases": [
+            "Бобы мунг"
+          ]
+        },
+        "el": {
+          "name": "Φασόλι μουνγκ"
+        }
+      }
+    },
+    {
+      "id": "mushroom",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Mushroom"
+        },
+        "es": {
+          "name": "Champiñón",
+          "aliases": [
+            "Hongo",
+            "Seta"
+          ]
+        },
+        "fr": {
+          "name": "Champignon"
+        },
+        "de": {
+          "name": "Pilz",
+          "aliases": [
+            "Champignon"
+          ]
+        },
+        "ru": {
+          "name": "Гриб",
+          "aliases": [
+            "Шампиньон"
+          ]
+        },
+        "el": {
+          "name": "Μανιτάρι"
+        }
+      }
+    },
+    {
+      "id": "mustard",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Mustard",
+          "aliases": [
+            "Mustard greens"
+          ]
+        },
+        "es": {
+          "name": "Mostaza"
+        },
+        "fr": {
+          "name": "Moutarde"
+        },
+        "de": {
+          "name": "Senf",
+          "aliases": [
+            "Senfkohl"
+          ]
+        },
+        "ru": {
+          "name": "Горчица"
+        },
+        "el": {
+          "name": "Σινάπι",
+          "aliases": [
+            "Μουστάρδα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "nectarine",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Nectarine"
+        },
+        "es": {
+          "name": "Nectarina",
+          "aliases": [
+            "Pelón"
+          ]
+        },
+        "fr": {
+          "name": "Nectarine",
+          "aliases": [
+            "Brugnon"
+          ]
+        },
+        "de": {
+          "name": "Nektarine"
+        },
+        "ru": {
+          "name": "Нектарин"
+        },
+        "el": {
+          "name": "Νεκταρίνι"
+        }
+      }
+    },
+    {
+      "id": "nettle",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Nettle"
+        },
+        "es": {
+          "name": "Ortiga"
+        },
+        "fr": {
+          "name": "Ortie"
+        },
+        "de": {
+          "name": "Brennnessel"
+        },
+        "ru": {
+          "name": "Крапива"
+        },
+        "el": {
+          "name": "Τσουκνίδα"
+        }
+      }
+    },
+    {
+      "id": "noni",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Noni"
+        },
+        "es": {
+          "name": "Noni"
+        },
+        "fr": {
+          "name": "Noni"
+        },
+        "de": {
+          "name": "Noni"
+        },
+        "ru": {
+          "name": "Нони"
+        },
+        "el": {
+          "name": "Νόνι"
+        }
+      }
+    },
+    {
+      "id": "nopal",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Nopal",
+          "aliases": [
+            "Cactus pad"
+          ]
+        },
+        "es": {
+          "name": "Nopal"
+        },
+        "fr": {
+          "name": "Nopal"
+        },
+        "de": {
+          "name": "Nopal",
+          "aliases": [
+            "Feigenkaktusblatt"
+          ]
+        },
+        "ru": {
+          "name": "Нопаль"
+        },
+        "el": {
+          "name": "Νοπάλ"
+        }
+      }
+    },
+    {
+      "id": "nutmeg",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Nutmeg"
+        },
+        "es": {
+          "name": "Nuez moscada"
+        },
+        "fr": {
+          "name": "Muscade",
+          "aliases": [
+            "Noix de muscade"
+          ]
+        },
+        "de": {
+          "name": "Muskatnuss",
+          "aliases": [
+            "Muskat"
+          ]
+        },
+        "ru": {
+          "name": "Мускатный орех"
+        },
+        "el": {
+          "name": "Μοσχοκάρυδο"
+        }
+      }
+    },
+    {
+      "id": "oca",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Oca"
+        },
+        "es": {
+          "name": "Oca",
+          "aliases": [
+            "Ibia"
+          ]
+        },
+        "fr": {
+          "name": "Oca du Pérou",
+          "aliases": [
+            "Oca"
+          ]
+        },
+        "de": {
+          "name": "Oca",
+          "aliases": [
+            "Knollen-Sauerklee"
+          ]
+        },
+        "ru": {
+          "name": "Ока"
+        },
+        "el": {
+          "name": "Όκα"
+        }
+      }
+    },
+    {
+      "id": "okra",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Okra",
+          "aliases": [
+            "Lady's finger",
+            "Gumbo"
+          ]
+        },
+        "es": {
+          "name": "Okra",
+          "aliases": [
+            "Quimbombó",
+            "Chaucha turca"
+          ]
+        },
+        "fr": {
+          "name": "Gombo",
+          "aliases": [
+            "Okra"
+          ]
+        },
+        "de": {
+          "name": "Okra"
+        },
+        "ru": {
+          "name": "Бамия",
+          "aliases": [
+            "Окра"
+          ]
+        },
+        "el": {
+          "name": "Μπάμια"
+        }
+      }
+    },
+    {
+      "id": "olive",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Olive"
+        },
+        "es": {
+          "name": "Aceituna",
+          "aliases": [
+            "Oliva"
+          ]
+        },
+        "fr": {
+          "name": "Olive"
+        },
+        "de": {
+          "name": "Olive"
+        },
+        "ru": {
+          "name": "Оливка",
+          "aliases": [
+            "Маслина"
+          ]
+        },
+        "el": {
+          "name": "Ελιά"
+        }
+      }
+    },
+    {
+      "id": "onion",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Onion"
+        },
+        "es": {
+          "name": "Cebolla"
+        },
+        "fr": {
+          "name": "Oignon"
+        },
+        "de": {
+          "name": "Zwiebel"
+        },
+        "ru": {
+          "name": "Лук",
+          "aliases": [
+            "Репчатый лук"
+          ]
+        },
+        "el": {
+          "name": "Κρεμμύδι"
+        }
+      }
+    },
+    {
+      "id": "orach",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Orach",
+          "aliases": [
+            "Orache"
+          ]
+        },
+        "es": {
+          "name": "Armuelle"
+        },
+        "fr": {
+          "name": "Arroche"
+        },
+        "de": {
+          "name": "Melde",
+          "aliases": [
+            "Gartenmelde"
+          ]
+        },
+        "ru": {
+          "name": "Лебеда"
+        },
+        "el": {
+          "name": "Ατράφαξη"
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Orange"
+        },
+        "es": {
+          "name": "Naranja"
+        },
+        "fr": {
+          "name": "Orange"
+        },
+        "de": {
+          "name": "Orange",
+          "aliases": [
+            "Apfelsine"
+          ]
+        },
+        "ru": {
+          "name": "Апельсин"
+        },
+        "el": {
+          "name": "Πορτοκάλι"
+        }
+      }
+    },
+    {
+      "id": "oregano",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Oregano"
+        },
+        "es": {
+          "name": "Orégano"
+        },
+        "fr": {
+          "name": "Origan"
+        },
+        "de": {
+          "name": "Oregano"
+        },
+        "ru": {
+          "name": "Орегано",
+          "aliases": [
+            "Душица"
+          ]
+        },
+        "el": {
+          "name": "Ρίγανη"
+        }
+      }
+    },
+    {
+      "id": "papaya",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Papaya",
+          "aliases": [
+            "Pawpaw"
+          ]
+        },
+        "es": {
+          "name": "Papaya",
+          "aliases": [
+            "Lechosa",
+            "Fruta bomba"
+          ]
+        },
+        "fr": {
+          "name": "Papaye"
+        },
+        "de": {
+          "name": "Papaya"
+        },
+        "ru": {
+          "name": "Папайя"
+        },
+        "el": {
+          "name": "Παπάγια"
+        }
+      }
+    },
+    {
+      "id": "parsley",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Parsley"
+        },
+        "es": {
+          "name": "Perejil"
+        },
+        "fr": {
+          "name": "Persil"
+        },
+        "de": {
+          "name": "Petersilie"
+        },
+        "ru": {
+          "name": "Петрушка"
+        },
+        "el": {
+          "name": "Μαϊντανός"
+        }
+      }
+    },
+    {
+      "id": "parsnip",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Parsnip"
+        },
+        "es": {
+          "name": "Chirivía",
+          "aliases": [
+            "Pastinaca"
+          ]
+        },
+        "fr": {
+          "name": "Panais"
+        },
+        "de": {
+          "name": "Pastinake"
+        },
+        "ru": {
+          "name": "Пастернак"
+        },
+        "el": {
+          "name": "Παστινάκι",
+          "aliases": [
+            "Δαυκί"
+          ]
+        }
+      }
+    },
+    {
+      "id": "passion-fruit",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Passion fruit",
+          "aliases": [
+            "Maracuya"
+          ]
+        },
+        "es": {
+          "name": "Maracuyá",
+          "aliases": [
+            "Parchita",
+            "Fruta de la pasión",
+            "Chinola"
+          ]
+        },
+        "fr": {
+          "name": "Fruit de la passion",
+          "aliases": [
+            "Maracuja"
+          ]
+        },
+        "de": {
+          "name": "Maracuja",
+          "aliases": [
+            "Passionsfrucht"
+          ]
+        },
+        "ru": {
+          "name": "Маракуйя"
+        },
+        "el": {
+          "name": "Μαρακούγια",
+          "aliases": [
+            "Φρούτο του πάθους"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pea",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Pea"
+        },
+        "es": {
+          "name": "Guisante",
+          "aliases": [
+            "Arveja",
+            "Chícharo"
+          ]
+        },
+        "fr": {
+          "name": "Pois",
+          "aliases": [
+            "Petit pois"
+          ]
+        },
+        "de": {
+          "name": "Erbse"
+        },
+        "ru": {
+          "name": "Горох"
+        },
+        "el": {
+          "name": "Αρακάς",
+          "aliases": [
+            "Μπιζέλι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "peach",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Peach"
+        },
+        "es": {
+          "name": "Melocotón",
+          "aliases": [
+            "Durazno"
+          ]
+        },
+        "fr": {
+          "name": "Pêche"
+        },
+        "de": {
+          "name": "Pfirsich"
+        },
+        "ru": {
+          "name": "Персик"
+        },
+        "el": {
+          "name": "Ροδάκινο"
+        }
+      }
+    },
+    {
+      "id": "peanut",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Peanut",
+          "aliases": [
+            "Groundnut"
+          ]
+        },
+        "es": {
+          "name": "Cacahuete",
+          "aliases": [
+            "Maní",
+            "Cacahuate"
+          ]
+        },
+        "fr": {
+          "name": "Cacahuète",
+          "aliases": [
+            "Arachide"
+          ]
+        },
+        "de": {
+          "name": "Erdnuss"
+        },
+        "ru": {
+          "name": "Арахис"
+        },
+        "el": {
+          "name": "Αράπικο φιστίκι",
+          "aliases": [
+            "Αραχίδα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pear",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Pear"
+        },
+        "es": {
+          "name": "Pera"
+        },
+        "fr": {
+          "name": "Poire"
+        },
+        "de": {
+          "name": "Birne"
+        },
+        "ru": {
+          "name": "Груша"
+        },
+        "el": {
+          "name": "Αχλάδι"
+        }
+      }
+    },
+    {
+      "id": "pepino",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Pepino"
+        },
+        "es": {
+          "name": "Pepino dulce"
+        },
+        "fr": {
+          "name": "Pépino",
+          "aliases": [
+            "Poire-melon"
+          ]
+        },
+        "de": {
+          "name": "Pepino",
+          "aliases": [
+            "Melonenbirne"
+          ]
+        },
+        "ru": {
+          "name": "Пепино",
+          "aliases": [
+            "Дынная груша"
+          ]
+        },
+        "el": {
+          "name": "Πεπίνο"
+        }
+      }
+    },
+    {
+      "id": "pepper",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Pepper",
+          "aliases": [
+            "Bell pepper",
+            "Capsicum"
+          ]
+        },
+        "es": {
+          "name": "Pimiento",
+          "aliases": [
+            "Morrón",
+            "Pimentón"
+          ]
+        },
+        "fr": {
+          "name": "Poivron"
+        },
+        "de": {
+          "name": "Paprika"
+        },
+        "ru": {
+          "name": "Перец",
+          "aliases": [
+            "Болгарский перец"
+          ]
+        },
+        "el": {
+          "name": "Πιπεριά"
+        }
+      }
+    },
+    {
+      "id": "persimmon",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Persimmon",
+          "aliases": [
+            "Kaki",
+            "Sharon fruit"
+          ]
+        },
+        "es": {
+          "name": "Caqui",
+          "aliases": [
+            "Kaki",
+            "Pérsimo"
+          ]
+        },
+        "fr": {
+          "name": "Kaki"
+        },
+        "de": {
+          "name": "Kaki",
+          "aliases": [
+            "Persimone"
+          ]
+        },
+        "ru": {
+          "name": "Хурма"
+        },
+        "el": {
+          "name": "Λωτός"
+        }
+      }
+    },
+    {
+      "id": "physalis",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Physalis",
+          "aliases": [
+            "Groundcherry",
+            "Cape gooseberry"
+          ]
+        },
+        "es": {
+          "name": "Uchuva",
+          "aliases": [
+            "Alquejenje",
+            "Aguaymanto",
+            "Fisalis"
+          ]
+        },
+        "fr": {
+          "name": "Physalis",
+          "aliases": [
+            "Amour en cage"
+          ]
+        },
+        "de": {
+          "name": "Physalis",
+          "aliases": [
+            "Kapstachelbeere"
+          ]
+        },
+        "ru": {
+          "name": "Физалис"
+        },
+        "el": {
+          "name": "Φυσαλίδα",
+          "aliases": [
+            "Φυσάλις"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pigeon-pea",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Pigeon pea"
+        },
+        "es": {
+          "name": "Gandul",
+          "aliases": [
+            "Guandú",
+            "Quinchoncho"
+          ]
+        },
+        "fr": {
+          "name": "Pois d'Angole",
+          "aliases": [
+            "Pois cajan"
+          ]
+        },
+        "de": {
+          "name": "Straucherbse"
+        },
+        "ru": {
+          "name": "Голубиный горох",
+          "aliases": [
+            "Каянус"
+          ]
+        },
+        "el": {
+          "name": "Καγιάνος"
+        }
+      }
+    },
+    {
+      "id": "pineapple",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Pineapple"
+        },
+        "es": {
+          "name": "Piña",
+          "aliases": [
+            "Ananá",
+            "Ananás"
+          ]
+        },
+        "fr": {
+          "name": "Ananas"
+        },
+        "de": {
+          "name": "Ananas"
+        },
+        "ru": {
+          "name": "Ананас"
+        },
+        "el": {
+          "name": "Ανανάς"
+        }
+      }
+    },
+    {
+      "id": "plantain",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Plantain"
+        },
+        "es": {
+          "name": "Plátano macho",
+          "aliases": [
+            "Plátano verde"
+          ]
+        },
+        "fr": {
+          "name": "Banane plantain",
+          "aliases": [
+            "Plantain"
+          ]
+        },
+        "de": {
+          "name": "Kochbanane"
+        },
+        "ru": {
+          "name": "Плантан",
+          "aliases": [
+            "Овощной банан"
+          ]
+        },
+        "el": {
+          "name": "Αντιλλομπανάνα",
+          "aliases": [
+            "Πλαντέιν"
+          ]
+        }
+      }
+    },
+    {
+      "id": "plum",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Plum"
+        },
+        "es": {
+          "name": "Ciruela"
+        },
+        "fr": {
+          "name": "Prune"
+        },
+        "de": {
+          "name": "Pflaume"
+        },
+        "ru": {
+          "name": "Слива"
+        },
+        "el": {
+          "name": "Δαμάσκηνο"
+        }
+      }
+    },
+    {
+      "id": "pomegranate",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Pomegranate"
+        },
+        "es": {
+          "name": "Granada"
+        },
+        "fr": {
+          "name": "Grenade"
+        },
+        "de": {
+          "name": "Granatapfel"
+        },
+        "ru": {
+          "name": "Гранат"
+        },
+        "el": {
+          "name": "Ρόδι"
+        }
+      }
+    },
+    {
+      "id": "pomelo",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Pomelo",
+          "aliases": [
+            "Shaddock"
+          ]
+        },
+        "es": {
+          "name": "Pampelmusa",
+          "aliases": [
+            "Cimboa"
+          ]
+        },
+        "fr": {
+          "name": "Pomélo",
+          "aliases": [
+            "Chadec"
+          ]
+        },
+        "de": {
+          "name": "Pomelo"
+        },
+        "ru": {
+          "name": "Помело"
+        },
+        "el": {
+          "name": "Πομέλο",
+          "aliases": [
+            "Φράπα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "potato",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Potato"
+        },
+        "es": {
+          "name": "Patata",
+          "aliases": [
+            "Papa"
+          ]
+        },
+        "fr": {
+          "name": "Pomme de terre",
+          "aliases": [
+            "Patate"
+          ]
+        },
+        "de": {
+          "name": "Kartoffel",
+          "aliases": [
+            "Erdapfel"
+          ]
+        },
+        "ru": {
+          "name": "Картофель",
+          "aliases": [
+            "Картошка"
+          ]
+        },
+        "el": {
+          "name": "Πατάτα"
+        }
+      }
+    },
+    {
+      "id": "prickly-pear",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Prickly pear",
+          "aliases": [
+            "Cactus fig"
+          ]
+        },
+        "es": {
+          "name": "Tuna",
+          "aliases": [
+            "Higo chumbo",
+            "Chumbo"
+          ]
+        },
+        "fr": {
+          "name": "Figue de Barbarie"
+        },
+        "de": {
+          "name": "Kaktusfeige"
+        },
+        "ru": {
+          "name": "Опунция"
+        },
+        "el": {
+          "name": "Φραγκόσυκο"
+        }
+      }
+    },
+    {
+      "id": "pumpkin",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Pumpkin"
+        },
+        "es": {
+          "name": "Calabaza",
+          "aliases": [
+            "Zapallo",
+            "Auyama"
+          ]
+        },
+        "fr": {
+          "name": "Citrouille",
+          "aliases": [
+            "Potiron"
+          ]
+        },
+        "de": {
+          "name": "Kürbis"
+        },
+        "ru": {
+          "name": "Тыква"
+        },
+        "el": {
+          "name": "Κολοκύθα"
+        }
+      }
+    },
+    {
+      "id": "purslane",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Purslane"
+        },
+        "es": {
+          "name": "Verdolaga"
+        },
+        "fr": {
+          "name": "Pourpier"
+        },
+        "de": {
+          "name": "Portulak"
+        },
+        "ru": {
+          "name": "Портулак"
+        },
+        "el": {
+          "name": "Αντράκλα",
+          "aliases": [
+            "Γλιστρίδα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "quince",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Quince"
+        },
+        "es": {
+          "name": "Membrillo"
+        },
+        "fr": {
+          "name": "Coing"
+        },
+        "de": {
+          "name": "Quitte"
+        },
+        "ru": {
+          "name": "Айва"
+        },
+        "el": {
+          "name": "Κυδώνι"
+        }
+      }
+    },
+    {
+      "id": "radicchio",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Radicchio"
+        },
+        "es": {
+          "name": "Radicchio",
+          "aliases": [
+            "Achicoria roja"
+          ]
+        },
+        "fr": {
+          "name": "Radicchio",
+          "aliases": [
+            "Trévise"
+          ]
+        },
+        "de": {
+          "name": "Radicchio"
+        },
+        "ru": {
+          "name": "Радиччио",
+          "aliases": [
+            "Радиккио"
+          ]
+        },
+        "el": {
+          "name": "Ραντίτσιο"
+        }
+      }
+    },
+    {
+      "id": "radish",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Radish"
+        },
+        "es": {
+          "name": "Rábano",
+          "aliases": [
+            "Rabanito"
+          ]
+        },
+        "fr": {
+          "name": "Radis"
+        },
+        "de": {
+          "name": "Radieschen"
+        },
+        "ru": {
+          "name": "Редис",
+          "aliases": [
+            "Редька"
+          ]
+        },
+        "el": {
+          "name": "Ραπανάκι"
+        }
+      }
+    },
+    {
+      "id": "rambutan",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Rambutan"
+        },
+        "es": {
+          "name": "Rambután",
+          "aliases": [
+            "Mamón chino"
+          ]
+        },
+        "fr": {
+          "name": "Ramboutan"
+        },
+        "de": {
+          "name": "Rambutan"
+        },
+        "ru": {
+          "name": "Рамбутан"
+        },
+        "el": {
+          "name": "Ραμπουτάν"
+        }
+      }
+    },
+    {
+      "id": "rapini",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Rapini",
+          "aliases": [
+            "Broccoli rabe"
+          ]
+        },
+        "es": {
+          "name": "Grelo",
+          "aliases": [
+            "Rapini"
+          ]
+        },
+        "fr": {
+          "name": "Rapini",
+          "aliases": [
+            "Brocoli-rave"
+          ]
+        },
+        "de": {
+          "name": "Stängelkohl",
+          "aliases": [
+            "Cima di Rapa"
+          ]
+        },
+        "ru": {
+          "name": "Рапини"
+        },
+        "el": {
+          "name": "Ραπίνι"
+        }
+      }
+    },
+    {
+      "id": "raspberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Raspberry"
+        },
+        "es": {
+          "name": "Frambuesa"
+        },
+        "fr": {
+          "name": "Framboise"
+        },
+        "de": {
+          "name": "Himbeere"
+        },
+        "ru": {
+          "name": "Малина"
+        },
+        "el": {
+          "name": "Σμέουρο"
+        }
+      }
+    },
+    {
+      "id": "rhubarb",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Rhubarb"
+        },
+        "es": {
+          "name": "Ruibarbo"
+        },
+        "fr": {
+          "name": "Rhubarbe"
+        },
+        "de": {
+          "name": "Rhabarber"
+        },
+        "ru": {
+          "name": "Ревень"
+        },
+        "el": {
+          "name": "Ραβέντι"
+        }
+      }
+    },
+    {
+      "id": "romanesco",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Romanesco"
+        },
+        "es": {
+          "name": "Romanescu",
+          "aliases": [
+            "Romanesco"
+          ]
+        },
+        "fr": {
+          "name": "Chou romanesco",
+          "aliases": [
+            "Romanesco"
+          ]
+        },
+        "de": {
+          "name": "Romanesco"
+        },
+        "ru": {
+          "name": "Романеско"
+        },
+        "el": {
+          "name": "Ρομανέσκο"
+        }
+      }
+    },
+    {
+      "id": "rosehip",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Rosehip",
+          "aliases": [
+            "Rose hip"
+          ]
+        },
+        "es": {
+          "name": "Escaramujo",
+          "aliases": [
+            "Rosa mosqueta"
+          ]
+        },
+        "fr": {
+          "name": "Cynorrhodon",
+          "aliases": [
+            "Églantine"
+          ]
+        },
+        "de": {
+          "name": "Hagebutte"
+        },
+        "ru": {
+          "name": "Шиповник"
+        },
+        "el": {
+          "name": "Κυνόροδο"
+        }
+      }
+    },
+    {
+      "id": "rosemary",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Rosemary"
+        },
+        "es": {
+          "name": "Romero"
+        },
+        "fr": {
+          "name": "Romarin"
+        },
+        "de": {
+          "name": "Rosmarin"
+        },
+        "ru": {
+          "name": "Розмарин"
+        },
+        "el": {
+          "name": "Δενδρολίβανο"
+        }
+      }
+    },
+    {
+      "id": "rowanberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Rowanberry",
+          "aliases": [
+            "Rowan"
+          ]
+        },
+        "es": {
+          "name": "Serbal"
+        },
+        "fr": {
+          "name": "Sorbier",
+          "aliases": [
+            "Sorbe"
+          ]
+        },
+        "de": {
+          "name": "Vogelbeere",
+          "aliases": [
+            "Eberesche"
+          ]
+        },
+        "ru": {
+          "name": "Рябина"
+        },
+        "el": {
+          "name": "Σορβιά"
+        }
+      }
+    },
+    {
+      "id": "rutabaga",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Rutabaga",
+          "aliases": [
+            "Swede"
+          ]
+        },
+        "es": {
+          "name": "Colinabo sueco",
+          "aliases": [
+            "Rutabaga"
+          ]
+        },
+        "fr": {
+          "name": "Rutabaga"
+        },
+        "de": {
+          "name": "Steckrübe",
+          "aliases": [
+            "Kohlrübe"
+          ]
+        },
+        "ru": {
+          "name": "Брюква"
+        },
+        "el": {
+          "name": "Ρουταμπάγκα"
+        }
+      }
+    },
+    {
+      "id": "saffron",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Saffron"
+        },
+        "es": {
+          "name": "Azafrán"
+        },
+        "fr": {
+          "name": "Safran"
+        },
+        "de": {
+          "name": "Safran"
+        },
+        "ru": {
+          "name": "Шафран"
+        },
+        "el": {
+          "name": "Κρόκος",
+          "aliases": [
+            "Σαφράν"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sage",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Sage"
+        },
+        "es": {
+          "name": "Salvia"
+        },
+        "fr": {
+          "name": "Sauge"
+        },
+        "de": {
+          "name": "Salbei"
+        },
+        "ru": {
+          "name": "Шалфей"
+        },
+        "el": {
+          "name": "Φασκόμηλο"
+        }
+      }
+    },
+    {
+      "id": "salak",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Salak",
+          "aliases": [
+            "Snake fruit"
+          ]
+        },
+        "es": {
+          "name": "Salak",
+          "aliases": [
+            "Fruta serpiente"
+          ]
+        },
+        "fr": {
+          "name": "Salak"
+        },
+        "de": {
+          "name": "Salak",
+          "aliases": [
+            "Schlangenfrucht"
+          ]
+        },
+        "ru": {
+          "name": "Салак"
+        },
+        "el": {
+          "name": "Σαλάκ"
+        }
+      }
+    },
+    {
+      "id": "salsify",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Salsify"
+        },
+        "es": {
+          "name": "Salsifí"
+        },
+        "fr": {
+          "name": "Salsifis",
+          "aliases": [
+            "Scorsonère"
+          ]
+        },
+        "de": {
+          "name": "Schwarzwurzel",
+          "aliases": [
+            "Haferwurzel"
+          ]
+        },
+        "ru": {
+          "name": "Козлобородник",
+          "aliases": [
+            "Сальсифи"
+          ]
+        },
+        "el": {
+          "name": "Τραγοπώγων",
+          "aliases": [
+            "Σαλσίφι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "samphire",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Samphire",
+          "aliases": [
+            "Sea beans",
+            "Salicornia"
+          ]
+        },
+        "es": {
+          "name": "Salicornia",
+          "aliases": [
+            "Hinojo marino"
+          ]
+        },
+        "fr": {
+          "name": "Salicorne",
+          "aliases": [
+            "Criste marine"
+          ]
+        },
+        "de": {
+          "name": "Queller",
+          "aliases": [
+            "Meerfenchel"
+          ]
+        },
+        "ru": {
+          "name": "Солерос",
+          "aliases": [
+            "Критмум"
+          ]
+        },
+        "el": {
+          "name": "Κρίταμο",
+          "aliases": [
+            "Αλμύρα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "santol",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Santol"
+        },
+        "es": {
+          "name": "Santol"
+        },
+        "fr": {
+          "name": "Santol"
+        },
+        "de": {
+          "name": "Santol"
+        },
+        "ru": {
+          "name": "Сантол"
+        },
+        "el": {
+          "name": "Σαντόλ"
+        }
+      }
+    },
+    {
+      "id": "sapodilla",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Sapodilla",
+          "aliases": [
+            "Chikoo",
+            "Naseberry"
+          ]
+        },
+        "es": {
+          "name": "Chicozapote",
+          "aliases": [
+            "Níspero americano",
+            "Zapote chico"
+          ]
+        },
+        "fr": {
+          "name": "Sapotille"
+        },
+        "de": {
+          "name": "Breiapfel",
+          "aliases": [
+            "Sapodilla"
+          ]
+        },
+        "ru": {
+          "name": "Саподилла"
+        },
+        "el": {
+          "name": "Σαποντίλα"
+        }
+      }
+    },
+    {
+      "id": "sapote",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Sapote"
+        },
+        "es": {
+          "name": "Zapote"
+        },
+        "fr": {
+          "name": "Sapote"
+        },
+        "de": {
+          "name": "Sapote"
+        },
+        "ru": {
+          "name": "Сапота"
+        },
+        "el": {
+          "name": "Σαπότε"
+        }
+      }
+    },
+    {
+      "id": "satsuma",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Satsuma"
+        },
+        "es": {
+          "name": "Satsuma"
+        },
+        "fr": {
+          "name": "Satsuma"
+        },
+        "de": {
+          "name": "Satsuma"
+        },
+        "ru": {
+          "name": "Сатсума"
+        },
+        "el": {
+          "name": "Σατσούμα"
+        }
+      }
+    },
+    {
+      "id": "savory",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Savory"
+        },
+        "es": {
+          "name": "Ajedrea"
+        },
+        "fr": {
+          "name": "Sarriette"
+        },
+        "de": {
+          "name": "Bohnenkraut"
+        },
+        "ru": {
+          "name": "Чабер"
+        },
+        "el": {
+          "name": "Θρούμπι"
+        }
+      }
+    },
+    {
+      "id": "scallion",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Scallion",
+          "aliases": [
+            "Spring onion",
+            "Green onion"
+          ]
+        },
+        "es": {
+          "name": "Cebolleta",
+          "aliases": [
+            "Cebollín",
+            "Cebolla de verdeo"
+          ]
+        },
+        "fr": {
+          "name": "Ciboule",
+          "aliases": [
+            "Oignon vert"
+          ]
+        },
+        "de": {
+          "name": "Frühlingszwiebel",
+          "aliases": [
+            "Lauchzwiebel"
+          ]
+        },
+        "ru": {
+          "name": "Зелёный лук",
+          "aliases": [
+            "Лук-батун"
+          ]
+        },
+        "el": {
+          "name": "Φρέσκο κρεμμυδάκι"
+        }
+      }
+    },
+    {
+      "id": "sea-buckthorn",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Sea buckthorn"
+        },
+        "es": {
+          "name": "Espino amarillo"
+        },
+        "fr": {
+          "name": "Argousier",
+          "aliases": [
+            "Argouse"
+          ]
+        },
+        "de": {
+          "name": "Sanddorn"
+        },
+        "ru": {
+          "name": "Облепиха"
+        },
+        "el": {
+          "name": "Ιπποφαές"
+        }
+      }
+    },
+    {
+      "id": "serviceberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Serviceberry",
+          "aliases": [
+            "Juneberry",
+            "Saskatoon"
+          ]
+        },
+        "es": {
+          "name": "Guillomo"
+        },
+        "fr": {
+          "name": "Amélanche"
+        },
+        "de": {
+          "name": "Felsenbirne"
+        },
+        "ru": {
+          "name": "Ирга"
+        },
+        "el": {
+          "name": "Αμελάνχιο"
+        }
+      }
+    },
+    {
+      "id": "shallot",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Shallot"
+        },
+        "es": {
+          "name": "Chalota",
+          "aliases": [
+            "Escalonia"
+          ]
+        },
+        "fr": {
+          "name": "Échalote"
+        },
+        "de": {
+          "name": "Schalotte"
+        },
+        "ru": {
+          "name": "Лук-шалот",
+          "aliases": [
+            "Шалот"
+          ]
+        },
+        "el": {
+          "name": "Εσαλότ",
+          "aliases": [
+            "Ασκαλώνιο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shiso",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Shiso",
+          "aliases": [
+            "Perilla"
+          ]
+        },
+        "es": {
+          "name": "Shiso",
+          "aliases": [
+            "Perilla"
+          ]
+        },
+        "fr": {
+          "name": "Shiso",
+          "aliases": [
+            "Périlla"
+          ]
+        },
+        "de": {
+          "name": "Shiso",
+          "aliases": [
+            "Perilla"
+          ]
+        },
+        "ru": {
+          "name": "Шисо",
+          "aliases": [
+            "Перилла"
+          ]
+        },
+        "el": {
+          "name": "Σίσο",
+          "aliases": [
+            "Περίλλα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sloe",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Sloe",
+          "aliases": [
+            "Blackthorn"
+          ]
+        },
+        "es": {
+          "name": "Endrina"
+        },
+        "fr": {
+          "name": "Prunelle"
+        },
+        "de": {
+          "name": "Schlehe"
+        },
+        "ru": {
+          "name": "Тёрн"
+        },
+        "el": {
+          "name": "Τσαπουρνιά",
+          "aliases": [
+            "Αγριοδαμάσκηνο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sorrel",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Sorrel"
+        },
+        "es": {
+          "name": "Acedera"
+        },
+        "fr": {
+          "name": "Oseille"
+        },
+        "de": {
+          "name": "Sauerampfer"
+        },
+        "ru": {
+          "name": "Щавель"
+        },
+        "el": {
+          "name": "Ξινήθρα",
+          "aliases": [
+            "Λάπαθο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "soursop",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Soursop",
+          "aliases": [
+            "Graviola"
+          ]
+        },
+        "es": {
+          "name": "Guanábana"
+        },
+        "fr": {
+          "name": "Corossol"
+        },
+        "de": {
+          "name": "Stachelannone",
+          "aliases": [
+            "Graviola"
+          ]
+        },
+        "ru": {
+          "name": "Сметанное яблоко",
+          "aliases": [
+            "Гуанабана"
+          ]
+        },
+        "el": {
+          "name": "Γκουαναμπάνα",
+          "aliases": [
+            "Γκραβιόλα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "soybean",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Soybean",
+          "aliases": [
+            "Soya",
+            "Soy"
+          ]
+        },
+        "es": {
+          "name": "Soja",
+          "aliases": [
+            "Soya"
+          ]
+        },
+        "fr": {
+          "name": "Soja"
+        },
+        "de": {
+          "name": "Sojabohne",
+          "aliases": [
+            "Soja"
+          ]
+        },
+        "ru": {
+          "name": "Соя"
+        },
+        "el": {
+          "name": "Σόγια"
+        }
+      }
+    },
+    {
+      "id": "spinach",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Spinach"
+        },
+        "es": {
+          "name": "Espinaca"
+        },
+        "fr": {
+          "name": "Épinard"
+        },
+        "de": {
+          "name": "Spinat"
+        },
+        "ru": {
+          "name": "Шпинат"
+        },
+        "el": {
+          "name": "Σπανάκι"
+        }
+      }
+    },
+    {
+      "id": "squash",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Squash"
+        },
+        "es": {
+          "name": "Calabacín de invierno",
+          "aliases": [
+            "Zapallito"
+          ]
+        },
+        "fr": {
+          "name": "Courge"
+        },
+        "de": {
+          "name": "Speisekürbis"
+        },
+        "ru": {
+          "name": "Патиссон",
+          "aliases": [
+            "Сквош"
+          ]
+        },
+        "el": {
+          "name": "Κολοκύθα γλυκιά"
+        }
+      }
+    },
+    {
+      "id": "strawberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Strawberry"
+        },
+        "es": {
+          "name": "Fresa",
+          "aliases": [
+            "Frutilla"
+          ]
+        },
+        "fr": {
+          "name": "Fraise"
+        },
+        "de": {
+          "name": "Erdbeere"
+        },
+        "ru": {
+          "name": "Клубника",
+          "aliases": [
+            "Земляника"
+          ]
+        },
+        "el": {
+          "name": "Φράουλα"
+        }
+      }
+    },
+    {
+      "id": "sugarcane",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Sugarcane",
+          "aliases": [
+            "Sugar cane"
+          ]
+        },
+        "es": {
+          "name": "Caña de azúcar"
+        },
+        "fr": {
+          "name": "Canne à sucre"
+        },
+        "de": {
+          "name": "Zuckerrohr"
+        },
+        "ru": {
+          "name": "Сахарный тростник"
+        },
+        "el": {
+          "name": "Ζαχαροκάλαμο"
+        }
+      }
+    },
+    {
+      "id": "sunchoke",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Sunchoke",
+          "aliases": [
+            "Jerusalem artichoke",
+            "Topinambur"
+          ]
+        },
+        "es": {
+          "name": "Tupinambo",
+          "aliases": [
+            "Aguaturma"
+          ]
+        },
+        "fr": {
+          "name": "Topinambour"
+        },
+        "de": {
+          "name": "Topinambur"
+        },
+        "ru": {
+          "name": "Топинамбур"
+        },
+        "el": {
+          "name": "Κολοκάσι ηλίανθου",
+          "aliases": [
+            "Τοπιναμπούρ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sweet-potato",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Sweet potato"
+        },
+        "es": {
+          "name": "Batata",
+          "aliases": [
+            "Camote",
+            "Boniato"
+          ]
+        },
+        "fr": {
+          "name": "Patate douce"
+        },
+        "de": {
+          "name": "Süßkartoffel"
+        },
+        "ru": {
+          "name": "Батат"
+        },
+        "el": {
+          "name": "Γλυκοπατάτα"
+        }
+      }
+    },
+    {
+      "id": "sweetsop",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Sweetsop",
+          "aliases": [
+            "Sugar apple"
+          ]
+        },
+        "es": {
+          "name": "Anón"
+        },
+        "fr": {
+          "name": "Pomme-cannelle",
+          "aliases": [
+            "Zatte"
+          ]
+        },
+        "de": {
+          "name": "Zimtapfel",
+          "aliases": [
+            "Rahmapfel"
+          ]
+        },
+        "ru": {
+          "name": "Сахарное яблоко",
+          "aliases": [
+            "Аннона"
+          ]
+        },
+        "el": {
+          "name": "Ζαχαρόμηλο"
+        }
+      }
+    },
+    {
+      "id": "tamarillo",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Tamarillo",
+          "aliases": [
+            "Tree tomato"
+          ]
+        },
+        "es": {
+          "name": "Tamarillo",
+          "aliases": [
+            "Tomate de árbol"
+          ]
+        },
+        "fr": {
+          "name": "Tamarillo",
+          "aliases": [
+            "Tomate en arbre"
+          ]
+        },
+        "de": {
+          "name": "Tamarillo",
+          "aliases": [
+            "Baumtomate"
+          ]
+        },
+        "ru": {
+          "name": "Тамарилло"
+        },
+        "el": {
+          "name": "Ταμαρίλο"
+        }
+      }
+    },
+    {
+      "id": "tamarind",
+      "category": "legume",
+      "translations": {
+        "en": {
+          "name": "Tamarind"
+        },
+        "es": {
+          "name": "Tamarindo"
+        },
+        "fr": {
+          "name": "Tamarin"
+        },
+        "de": {
+          "name": "Tamarinde"
+        },
+        "ru": {
+          "name": "Тамаринд"
+        },
+        "el": {
+          "name": "Ταμάρινδος"
+        }
+      }
+    },
+    {
+      "id": "tangelo",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Tangelo"
+        },
+        "es": {
+          "name": "Tangelo"
+        },
+        "fr": {
+          "name": "Tangelo"
+        },
+        "de": {
+          "name": "Tangelo"
+        },
+        "ru": {
+          "name": "Танжело"
+        },
+        "el": {
+          "name": "Ταντζέλο"
+        }
+      }
+    },
+    {
+      "id": "tangerine",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Tangerine"
+        },
+        "es": {
+          "name": "Tangerina"
+        },
+        "fr": {
+          "name": "Tangerine"
+        },
+        "de": {
+          "name": "Tangerine"
+        },
+        "ru": {
+          "name": "Танжерин"
+        },
+        "el": {
+          "name": "Τανζερίνι"
+        }
+      }
+    },
+    {
+      "id": "taro",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Taro",
+          "aliases": [
+            "Eddoe",
+            "Dasheen"
+          ]
+        },
+        "es": {
+          "name": "Taro",
+          "aliases": [
+            "Ñame coco",
+            "Malanga isleña"
+          ]
+        },
+        "fr": {
+          "name": "Taro"
+        },
+        "de": {
+          "name": "Taro"
+        },
+        "ru": {
+          "name": "Таро"
+        },
+        "el": {
+          "name": "Κολοκάσι",
+          "aliases": [
+            "Τάρο"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tarragon",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Tarragon"
+        },
+        "es": {
+          "name": "Estragón"
+        },
+        "fr": {
+          "name": "Estragon"
+        },
+        "de": {
+          "name": "Estragon"
+        },
+        "ru": {
+          "name": "Эстрагон",
+          "aliases": [
+            "Тархун"
+          ]
+        },
+        "el": {
+          "name": "Εστραγκόν"
+        }
+      }
+    },
+    {
+      "id": "tatsoi",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Tatsoi"
+        },
+        "es": {
+          "name": "Tatsoi"
+        },
+        "fr": {
+          "name": "Tatsoi"
+        },
+        "de": {
+          "name": "Tatsoi"
+        },
+        "ru": {
+          "name": "Татсой"
+        },
+        "el": {
+          "name": "Τατσόι"
+        }
+      }
+    },
+    {
+      "id": "tayberry",
+      "category": "berry",
+      "translations": {
+        "en": {
+          "name": "Tayberry"
+        },
+        "es": {
+          "name": "Tayberry"
+        },
+        "fr": {
+          "name": "Tayberry"
+        },
+        "de": {
+          "name": "Taybeere"
+        },
+        "ru": {
+          "name": "Тайберри"
+        },
+        "el": {
+          "name": "Τέιμπερι"
+        }
+      }
+    },
+    {
+      "id": "thyme",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Thyme"
+        },
+        "es": {
+          "name": "Tomillo"
+        },
+        "fr": {
+          "name": "Thym"
+        },
+        "de": {
+          "name": "Thymian"
+        },
+        "ru": {
+          "name": "Тимьян",
+          "aliases": [
+            "Чабрец"
+          ]
+        },
+        "el": {
+          "name": "Θυμάρι"
+        }
+      }
+    },
+    {
+      "id": "tomatillo",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Tomatillo"
+        },
+        "es": {
+          "name": "Tomatillo",
+          "aliases": [
+            "Tomate verde",
+            "Miltomate"
+          ]
+        },
+        "fr": {
+          "name": "Tomatille",
+          "aliases": [
+            "Tomatillo"
+          ]
+        },
+        "de": {
+          "name": "Tomatillo"
+        },
+        "ru": {
+          "name": "Томатильо"
+        },
+        "el": {
+          "name": "Τοματίγιο"
+        }
+      }
+    },
+    {
+      "id": "tomato",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Tomato"
+        },
+        "es": {
+          "name": "Tomate",
+          "aliases": [
+            "Jitomate"
+          ]
+        },
+        "fr": {
+          "name": "Tomate"
+        },
+        "de": {
+          "name": "Tomate",
+          "aliases": [
+            "Paradeiser"
+          ]
+        },
+        "ru": {
+          "name": "Помидор",
+          "aliases": [
+            "Томат"
+          ]
+        },
+        "el": {
+          "name": "Ντομάτα",
+          "aliases": [
+            "Τομάτα"
+          ]
+        }
+      }
+    },
+    {
+      "id": "truffle",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Truffle"
+        },
+        "es": {
+          "name": "Trufa"
+        },
+        "fr": {
+          "name": "Truffe"
+        },
+        "de": {
+          "name": "Trüffel"
+        },
+        "ru": {
+          "name": "Трюфель"
+        },
+        "el": {
+          "name": "Τρούφα"
+        }
+      }
+    },
+    {
+      "id": "turmeric",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Turmeric"
+        },
+        "es": {
+          "name": "Cúrcuma"
+        },
+        "fr": {
+          "name": "Curcuma"
+        },
+        "de": {
+          "name": "Kurkuma"
+        },
+        "ru": {
+          "name": "Куркума"
+        },
+        "el": {
+          "name": "Κουρκουμάς"
+        }
+      }
+    },
+    {
+      "id": "turnip",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Turnip"
+        },
+        "es": {
+          "name": "Nabo"
+        },
+        "fr": {
+          "name": "Navet"
+        },
+        "de": {
+          "name": "Speiserübe",
+          "aliases": [
+            "Mairübe",
+            "Weiße Rübe"
+          ]
+        },
+        "ru": {
+          "name": "Репа"
+        },
+        "el": {
+          "name": "Γογγύλι"
+        }
+      }
+    },
+    {
+      "id": "ugli",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Ugli",
+          "aliases": [
+            "Ugli fruit"
+          ]
+        },
+        "es": {
+          "name": "Ugli"
+        },
+        "fr": {
+          "name": "Ugli"
+        },
+        "de": {
+          "name": "Ugli"
+        },
+        "ru": {
+          "name": "Угли",
+          "aliases": [
+            "Агли"
+          ]
+        },
+        "el": {
+          "name": "Ούγκλι"
+        }
+      }
+    },
+    {
+      "id": "ulluco",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Ulluco"
+        },
+        "es": {
+          "name": "Olluco",
+          "aliases": [
+            "Ulluco",
+            "Melloco",
+            "Papalisa"
+          ]
+        },
+        "fr": {
+          "name": "Ulluco"
+        },
+        "de": {
+          "name": "Ulluco"
+        },
+        "ru": {
+          "name": "Ульюко"
+        },
+        "el": {
+          "name": "Ουγιούκο"
+        }
+      }
+    },
+    {
+      "id": "vanilla",
+      "category": "herb",
+      "translations": {
+        "en": {
+          "name": "Vanilla"
+        },
+        "es": {
+          "name": "Vainilla"
+        },
+        "fr": {
+          "name": "Vanille"
+        },
+        "de": {
+          "name": "Vanille"
+        },
+        "ru": {
+          "name": "Ваниль"
+        },
+        "el": {
+          "name": "Βανίλια"
+        }
+      }
+    },
+    {
+      "id": "wasabi",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Wasabi"
+        },
+        "es": {
+          "name": "Wasabi"
+        },
+        "fr": {
+          "name": "Wasabi"
+        },
+        "de": {
+          "name": "Wasabi"
+        },
+        "ru": {
+          "name": "Васаби"
+        },
+        "el": {
+          "name": "Ουασάμπι",
+          "aliases": [
+            "Γουασάμπι"
+          ]
+        }
+      }
+    },
+    {
+      "id": "water-chestnut",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Water chestnut"
+        },
+        "es": {
+          "name": "Castaña de agua"
+        },
+        "fr": {
+          "name": "Châtaigne d'eau"
+        },
+        "de": {
+          "name": "Wasserkastanie"
+        },
+        "ru": {
+          "name": "Водяной каштан",
+          "aliases": [
+            "Чилим"
+          ]
+        },
+        "el": {
+          "name": "Νεροκάστανο"
+        }
+      }
+    },
+    {
+      "id": "watercress",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Watercress"
+        },
+        "es": {
+          "name": "Berro"
+        },
+        "fr": {
+          "name": "Cresson"
+        },
+        "de": {
+          "name": "Brunnenkresse"
+        },
+        "ru": {
+          "name": "Жеруха",
+          "aliases": [
+            "Водяной кресс"
+          ]
+        },
+        "el": {
+          "name": "Νεροκάρδαμο"
+        }
+      }
+    },
+    {
+      "id": "watermelon",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Watermelon"
+        },
+        "es": {
+          "name": "Sandía",
+          "aliases": [
+            "Patilla"
+          ]
+        },
+        "fr": {
+          "name": "Pastèque"
+        },
+        "de": {
+          "name": "Wassermelone"
+        },
+        "ru": {
+          "name": "Арбуз"
+        },
+        "el": {
+          "name": "Καρπούζι"
+        }
+      }
+    },
+    {
+      "id": "ximenia",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Ximenia"
+        },
+        "es": {
+          "name": "Ximenia",
+          "aliases": [
+            "Ciruelo cimarrón"
+          ]
+        },
+        "fr": {
+          "name": "Ximénia",
+          "aliases": [
+            "Prune de mer"
+          ]
+        },
+        "de": {
+          "name": "Ximenia"
+        },
+        "ru": {
+          "name": "Ксимения"
+        },
+        "el": {
+          "name": "Ξιμένια"
+        }
+      }
+    },
+    {
+      "id": "yacon",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Yacon"
+        },
+        "es": {
+          "name": "Yacón"
+        },
+        "fr": {
+          "name": "Yacon",
+          "aliases": [
+            "Poire de terre"
+          ]
+        },
+        "de": {
+          "name": "Yacon"
+        },
+        "ru": {
+          "name": "Якон"
+        },
+        "el": {
+          "name": "Γιακόν"
+        }
+      }
+    },
+    {
+      "id": "yam",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Yam"
+        },
+        "es": {
+          "name": "Ñame"
+        },
+        "fr": {
+          "name": "Igname"
+        },
+        "de": {
+          "name": "Yams",
+          "aliases": [
+            "Yamswurzel"
+          ]
+        },
+        "ru": {
+          "name": "Ямс"
+        },
+        "el": {
+          "name": "Γιαμ"
+        }
+      }
+    },
+    {
+      "id": "yuzu",
+      "category": "fruit",
+      "translations": {
+        "en": {
+          "name": "Yuzu"
+        },
+        "es": {
+          "name": "Yuzu"
+        },
+        "fr": {
+          "name": "Yuzu"
+        },
+        "de": {
+          "name": "Yuzu"
+        },
+        "ru": {
+          "name": "Юзу",
+          "aliases": [
+            "Юдзу"
+          ]
+        },
+        "el": {
+          "name": "Γιούζου"
+        }
+      }
+    },
+    {
+      "id": "zedoary",
+      "category": "root",
+      "translations": {
+        "en": {
+          "name": "Zedoary"
+        },
+        "es": {
+          "name": "Cedoaria"
+        },
+        "fr": {
+          "name": "Zédoaire"
+        },
+        "de": {
+          "name": "Zitwer"
+        },
+        "ru": {
+          "name": "Цитварный корень"
+        },
+        "el": {
+          "name": "Ζεντοάρι"
+        }
+      }
+    },
+    {
+      "id": "zucchini",
+      "category": "vegetable",
+      "translations": {
+        "en": {
+          "name": "Zucchini",
+          "aliases": [
+            "Courgette"
+          ]
+        },
+        "es": {
+          "name": "Calabacín",
+          "aliases": [
+            "Calabacita",
+            "Zapallito italiano"
+          ]
+        },
+        "fr": {
+          "name": "Courgette"
+        },
+        "de": {
+          "name": "Zucchini"
+        },
+        "ru": {
+          "name": "Кабачок",
+          "aliases": [
+            "Цукини"
+          ]
+        },
+        "el": {
+          "name": "Κολοκυθάκι"
+        }
+      }
+    }
+  ]
+}

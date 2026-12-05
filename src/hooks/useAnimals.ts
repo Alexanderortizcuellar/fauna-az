@@ -1,82 +1,119 @@
 import { useCallback, useEffect, useState } from 'react';
-import type { ActiveLanguageCode, AnimalEntry } from '../types/animal';
+import { COLLECTION_MAP } from '../data/collections';
+import type { ActiveLanguageCode, AnimalEntry, CollectionId } from '../types/animal';
 import { buildLanguageIndex, type LanguageIndex } from '../utils/animalMatcher';
 
-interface AnimalsDatasetPayload {
+interface DatasetPayload {
   meta?: {
     count?: number;
     version?: string;
   };
-  animals: AnimalEntry[];
+  animals?: AnimalEntry[];
+  items?: AnimalEntry[];
 }
 
-// Module-level cache so data is fetched once per session and indexes are never rebuilt unnecessarily
-let cachedAnimals: AnimalEntry[] | null = null;
-let inflightPromise: Promise<AnimalEntry[]> | null = null;
-const indexCache = new Map<ActiveLanguageCode, LanguageIndex>();
+// Module-level caches per collection so switching topics and languages is instant
+const cachedDatasets = new Map<CollectionId, AnimalEntry[]>();
+const inflightRequests = new Map<CollectionId, Promise<AnimalEntry[]>>();
+const indexCache = new Map<string, LanguageIndex>();
 
-async function fetchAnimalsDataset(): Promise<AnimalEntry[]> {
-  if (cachedAnimals) return cachedAnimals;
-  if (inflightPromise) return inflightPromise;
+async function fetchCollectionDataset(collectionId: CollectionId): Promise<AnimalEntry[]> {
+  const existing = cachedDatasets.get(collectionId);
+  if (existing) return existing;
 
-  const url = `${import.meta.env.BASE_URL}data/animals.json`;
-  inflightPromise = fetch(url)
+  const inflight = inflightRequests.get(collectionId);
+  if (inflight) return inflight;
+
+  const config = COLLECTION_MAP[collectionId];
+  const url = `${import.meta.env.BASE_URL}${config.dataFile}`;
+
+  const promise = fetch(url)
     .then(async (res) => {
       if (!res.ok) {
-        throw new Error(`Failed to load animal dataset (${res.status})`);
+        throw new Error(`Failed to load ${config.name.toLowerCase()} dataset (${res.status})`);
       }
-      const data = (await res.json()) as AnimalsDatasetPayload | AnimalEntry[];
-      const list = Array.isArray(data) ? data : data.animals;
+      const data = (await res.json()) as DatasetPayload | AnimalEntry[];
+      const list = Array.isArray(data) ? data : (data.items ?? data.animals);
       if (!Array.isArray(list) || list.length === 0) {
-        throw new Error('Animal dataset is empty or malformed');
+        throw new Error(`${config.name} dataset is empty or malformed`);
       }
-      cachedAnimals = list;
+      cachedDatasets.set(collectionId, list);
       return list;
     })
     .finally(() => {
-      inflightPromise = null;
+      inflightRequests.delete(collectionId);
     });
 
-  return inflightPromise;
+  inflightRequests.set(collectionId, promise);
+  return promise;
 }
 
 export function getCachedLanguageIndex(
-  animals: AnimalEntry[],
+  collectionId: CollectionId,
+  entries: AnimalEntry[],
   language: ActiveLanguageCode
 ): LanguageIndex {
-  const existing = indexCache.get(language);
-  if (existing && existing.totalAnimals === animals.length) {
+  const key = `${collectionId}:${language}`;
+  const existing = indexCache.get(key);
+  if (existing && existing.totalAnimals === entries.length) {
     return existing;
   }
-  const built = buildLanguageIndex(animals, language);
-  indexCache.set(language, built);
+  const built = buildLanguageIndex(entries, language);
+  indexCache.set(key, built);
   return built;
 }
 
-export function useAnimals() {
-  const [animals, setAnimals] = useState<AnimalEntry[] | null>(cachedAnimals);
-  const [loading, setLoading] = useState(!cachedAnimals);
+export function useCollectionData(collectionId: CollectionId) {
+  const [items, setItems] = useState<AnimalEntry[] | null>(
+    () => cachedDatasets.get(collectionId) ?? null
+  );
+  const [loading, setLoading] = useState(!cachedDatasets.has(collectionId));
   const [error, setError] = useState<string | null>(null);
 
-  const load = useCallback(() => {
-    setLoading(true);
-    setError(null);
-    fetchAnimalsDataset()
-      .then((list) => {
-        setAnimals(list);
+  const load = useCallback(
+    (targetId: CollectionId) => {
+      const cached = cachedDatasets.get(targetId);
+      if (cached) {
+        setItems(cached);
         setLoading(false);
-      })
-      .catch((err: unknown) => {
-        setError(err instanceof Error ? err.message : 'Unable to load animals');
-        setLoading(false);
-      });
-  }, []);
+        setError(null);
+        return;
+      }
+
+      setItems(null);
+      setLoading(true);
+      setError(null);
+
+      let cancelled = false;
+      fetchCollectionDataset(targetId)
+        .then((list) => {
+          if (cancelled) return;
+          setItems(list);
+          setLoading(false);
+        })
+        .catch((err: unknown) => {
+          if (cancelled) return;
+          setError(err instanceof Error ? err.message : 'Unable to load dataset');
+          setLoading(false);
+        });
+
+      return () => {
+        cancelled = true;
+      };
+    },
+    []
+  );
 
   useEffect(() => {
-    if (!cachedAnimals) {
-      load();
-    }
-  }, [load]);
+    return load(collectionId);
+  }, [collectionId, load]);
 
-  return { animals, loading, error, retry: load };
+  return {
+    items,
+    loading,
+    error,
+    retry: () => {
+      load(collectionId);
+    },
+  };
 }

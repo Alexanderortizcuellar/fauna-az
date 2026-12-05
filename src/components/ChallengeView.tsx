@@ -20,6 +20,7 @@ import { ACTIVE_LANGUAGES, CATEGORY_LABELS, LANGUAGE_MAP } from '../data/languag
 import type {
   ActiveLanguageCode,
   BestScoreRecord,
+  CollectionConfig,
   DiscoveredAnimal,
   QuizMode,
   TimerOption,
@@ -36,6 +37,7 @@ import { AlphabetBoard } from './AlphabetBoard';
 import { CATEGORY_STYLE, CategoryIcon } from './CategoryIcon';
 
 interface ChallengeViewProps {
+  collection: CollectionConfig;
   index: LanguageIndex;
   language: ActiveLanguageCode;
   onOpenAtlas: () => void;
@@ -53,15 +55,6 @@ const TIMER_OPTIONS: { value: TimerOption; label: string }[] = [
   { value: 0, label: 'Untimed' },
 ];
 
-const PLACEHOLDERS: Record<ActiveLanguageCode, (letter: string | null) => string> = {
-  en: (l) => (l ? `Type an animal starting with ${l}…` : 'Type any animal in English…'),
-  es: (l) => (l ? `Escribe un animal con ${l}…` : 'Escribe cualquier animal en español…'),
-  fr: (l) => (l ? `Saisissez un animal commençant par ${l}…` : 'Saisissez un animal en français…'),
-  de: (l) => (l ? `Gib ein Tier mit ${l} ein…` : 'Gib ein Tier auf Deutsch ein…'),
-  ru: (l) => (l ? `Введите животное на букву «${l}»…` : 'Введите любое животное на русском…'),
-  el: (l) => (l ? `Γράψτε ένα ζώο από «${l}»…` : 'Γράψτε οποιοδήποτε ζώο στα ελληνικά…'),
-};
-
 interface FeedbackState {
   tone: 'success' | 'warning' | 'error';
   message: string;
@@ -69,20 +62,36 @@ interface FeedbackState {
 }
 
 export function ChallengeView({
+  collection,
   index,
   language,
   onOpenAtlas,
   onRunningChange,
   externalPause,
 }: ChallengeViewProps) {
+  const totalsByLetter = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const letter of index.alphabet) {
+      map[letter] = index.byLetter[letter]?.length ?? 0;
+    }
+    return map;
+  }, [index]);
+
+  const playableAlphabet = useMemo(
+    () => index.alphabet.filter((l) => (totalsByLetter[l] ?? 0) > 0),
+    [index.alphabet, totalsByLetter]
+  );
+
+  const firstPlayableLetter = playableAlphabet[0] ?? index.alphabet[0] ?? 'A';
+
   const [phase, setPhase] = useState<Phase>('setup');
   const [mode, setMode] = useState<QuizMode>('sprint');
   const [timerOption, setTimerOption] = useState<TimerOption>(180);
   const [autoAdvance, setAutoAdvance] = useState(false);
-  const [blitzLetter, setBlitzLetter] = useState<string>(index.alphabet[0] ?? 'A');
+  const [blitzLetter, setBlitzLetter] = useState<string>(firstPlayableLetter);
 
   // Active quiz state
-  const [activeLetter, setActiveLetter] = useState<string>(index.alphabet[0] ?? 'A');
+  const [activeLetter, setActiveLetter] = useState<string>(firstPlayableLetter);
   const [openFilterLetter, setOpenFilterLetter] = useState<string | null>(null);
   const [inputValue, setInputValue] = useState('');
   const [discovered, setDiscovered] = useState<DiscoveredAnimal[]>([]);
@@ -94,16 +103,16 @@ export function ChallengeView({
   const [hintsUsed, setHintsUsed] = useState(0);
 
   // Summary state
-  const [reviewLetter, setReviewLetter] = useState<string>(index.alphabet[0] ?? 'A');
+  const [reviewLetter, setReviewLetter] = useState<string>(firstPlayableLetter);
   const [bestRecord, setBestRecord] = useState<BestScoreRecord | null>(
-    () => loadBestScores()[language] ?? null
+    () => loadBestScores(collection.id)[language] ?? null
   );
   const [newBestFlags, setNewBestFlags] = useState({ animals: false, letters: false });
 
   const inputRef = useRef<HTMLInputElement>(null);
   const langConfig = LANGUAGE_MAP[language];
 
-  // Reset cleanly when language changes
+  // Reset cleanly when language or collection changes
   useEffect(() => {
     setPhase('setup');
     setDiscovered([]);
@@ -113,13 +122,12 @@ export function ChallengeView({
     setActiveHint(null);
     setHintsUsed(0);
     setInputValue('');
-    const first = index.alphabet[0] ?? 'A';
-    setActiveLetter(first);
-    setBlitzLetter(first);
-    setReviewLetter(first);
+    setActiveLetter(firstPlayableLetter);
+    setBlitzLetter(firstPlayableLetter);
+    setReviewLetter(firstPlayableLetter);
     setOpenFilterLetter(null);
-    setBestRecord(loadBestScores()[language] ?? null);
-  }, [language, index.alphabet]);
+    setBestRecord(loadBestScores(collection.id)[language] ?? null);
+  }, [collection.id, language, firstPlayableLetter]);
 
   // Notify parent whether a round is in progress
   useEffect(() => {
@@ -144,27 +152,20 @@ export function ChallengeView({
     return map;
   }, [discovered]);
 
-  const totalsByLetter = useMemo(() => {
-    const map: Record<string, number> = {};
-    for (const letter of index.alphabet) {
-      map[letter] = index.byLetter[letter]?.length ?? 0;
-    }
-    return map;
-  }, [index]);
-
   const lettersCompleted = useMemo(
-    () => index.alphabet.filter((l) => (countsByLetter[l] ?? 0) > 0).length,
-    [index.alphabet, countsByLetter]
+    () => playableAlphabet.filter((l) => (countsByLetter[l] ?? 0) > 0).length,
+    [playableAlphabet, countsByLetter]
   );
 
   // Finish round helper
   const finishRound = (finalDiscovered = discovered, finalElapsed = elapsedSeconds) => {
     const uniqueLetters = new Set(finalDiscovered.map((d) => d.letter)).size;
     const { updated, isNewBestAnimals, isNewBestLetters } = saveRunScore(
+      collection.id,
       language,
       finalDiscovered.length,
       uniqueLetters,
-      index.alphabet.length,
+      playableAlphabet.length,
       finalElapsed
     );
     setBestRecord(updated);
@@ -172,7 +173,7 @@ export function ChallengeView({
       animals: isNewBestAnimals && finalDiscovered.length > 0,
       letters: isNewBestLetters && uniqueLetters > 0,
     });
-    setReviewLetter(mode === 'blitz' ? blitzLetter : index.alphabet[0] ?? 'A');
+    setReviewLetter(mode === 'blitz' ? blitzLetter : firstPlayableLetter);
     setPhase('summary');
     setIsPaused(false);
   };
@@ -186,7 +187,6 @@ export function ChallengeView({
         const next = prev + 1;
         if (timerOption > 0 && next >= timerOption) {
           window.clearInterval(interval);
-          // Defer state transition cleanly
           window.setTimeout(() => {
             finishRound(discovered, timerOption);
           }, 0);
@@ -198,7 +198,7 @@ export function ChallengeView({
 
     return () => window.clearInterval(interval);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [phase, isPaused, timerOption, discovered, mode, blitzLetter, language]);
+  }, [phase, isPaused, timerOption, discovered, mode, blitzLetter, language, collection.id]);
 
   // Keep input focused while playing
   useEffect(() => {
@@ -208,7 +208,10 @@ export function ChallengeView({
   }, [phase, isPaused, activeLetter]);
 
   const startChallenge = () => {
-    const initialLetter = mode === 'blitz' ? blitzLetter : index.alphabet[0] ?? 'A';
+    const initialLetter =
+      mode === 'blitz' && (totalsByLetter[blitzLetter] ?? 0) > 0
+        ? blitzLetter
+        : firstPlayableLetter;
     setActiveLetter(initialLetter);
     setOpenFilterLetter(null);
     setDiscovered([]);
@@ -222,16 +225,18 @@ export function ChallengeView({
   };
 
   const pickRandomBlitzLetter = () => {
-    const candidates = index.alphabet.filter((l) => (totalsByLetter[l] ?? 0) >= 3);
-    const pool = candidates.length > 0 ? candidates : index.alphabet;
+    const rich = playableAlphabet.filter((l) => (totalsByLetter[l] ?? 0) >= 3);
+    const pool = rich.length > 0 ? rich : playableAlphabet;
     const chosen = pool[Math.floor(Math.random() * pool.length)];
-    setBlitzLetter(chosen);
+    if (chosen) setBlitzLetter(chosen);
   };
 
   const stepLetter = (delta: number) => {
-    const currentIdx = index.alphabet.indexOf(activeLetter);
-    const nextIdx = (currentIdx + delta + index.alphabet.length) % index.alphabet.length;
-    setActiveLetter(index.alphabet[nextIdx]);
+    if (playableAlphabet.length === 0) return;
+    const currentIdx = playableAlphabet.indexOf(activeLetter);
+    const safeIdx = currentIdx === -1 ? 0 : currentIdx;
+    const nextIdx = (safeIdx + delta + playableAlphabet.length) % playableAlphabet.length;
+    setActiveLetter(playableAlphabet[nextIdx]);
     setActiveHint(null);
     setFeedback(null);
   };
@@ -240,21 +245,20 @@ export function ChallengeView({
     const targetLetter =
       mode === 'open'
         ? openFilterLetter ??
-          index.alphabet.find((l) => (countsByLetter[l] ?? 0) === 0) ??
-          index.alphabet[0]
+          playableAlphabet.find((l) => (countsByLetter[l] ?? 0) === 0) ??
+          firstPlayableLetter
         : activeLetter;
 
     const remaining = (index.byLetter[targetLetter] ?? []).filter((a) => !foundIdSet.has(a.id));
     if (remaining.length === 0) {
       setFeedback({
         tone: 'success',
-        message: `You already found every animal starting with ${targetLetter}!`,
+        message: `You already found every ${collection.itemSingular} starting with ${targetLetter}!`,
         key: Date.now(),
       });
       return;
     }
 
-    // Prefer a different animal if a hint is already showing
     const pool =
       remaining.length > 1 && activeHint
         ? remaining.filter((a) => a.id !== activeHint.animalId)
@@ -287,7 +291,6 @@ export function ChallengeView({
       setDiscovered(nextDiscovered);
       setInputValue('');
 
-      // Clear hint if they just solved the hinted animal
       if (activeHint?.animalId === result.animal.id) {
         setActiveHint(null);
       }
@@ -304,25 +307,22 @@ export function ChallengeView({
         key: Date.now(),
       });
 
-      // Auto-advance in Sprint mode if enabled
       if (mode === 'sprint' && autoAdvance) {
-        const currentIdx = index.alphabet.indexOf(activeLetter);
-        const nextEmpty = index.alphabet.find(
+        const currentIdx = playableAlphabet.indexOf(activeLetter);
+        const nextEmpty = playableAlphabet.find(
           (l, idx) => idx > currentIdx && (countsByLetter[l] ?? 0) === 0
         );
         if (nextEmpty) {
           setActiveLetter(nextEmpty);
           setActiveHint(null);
         } else {
-          // Wrap around to see if any letter earlier is still empty
-          const anyEmpty = index.alphabet.find(
+          const anyEmpty = playableAlphabet.find(
             (l) => l !== activeLetter && (countsByLetter[l] ?? 0) === 0
           );
           if (anyEmpty) {
             setActiveLetter(anyEmpty);
             setActiveHint(null);
           } else {
-            // Completed the full alphabet!
             window.setTimeout(() => finishRound(nextDiscovered, elapsedSeconds), 280);
           }
         }
@@ -353,8 +353,7 @@ export function ChallengeView({
 
     setFeedback({
       tone: 'error',
-      message:
-        'Not recognized — try the base animal name without color or species adjectives (e.g. "anaconda").',
+      message: collection.noMatchHint,
       key: Date.now(),
     });
   };
@@ -366,31 +365,32 @@ export function ChallengeView({
   // ===================== PHASE 1: SETUP =====================
   if (phase === 'setup') {
     return (
-      <div className="animate-fade-up mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-10">
+      <div className="animate-fade-up mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8">
         {/* Hero */}
-        <div className="mb-8 text-center">
+        <div className="mb-7 text-center">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#E6DFD3] bg-white px-3.5 py-1 text-xs font-medium text-[#56635B] shadow-2xs">
             <Sparkles className="h-3.5 w-3.5 text-[#C46A3B]" />
             <span>
-              {index.totalAnimals} curated base animals in {langConfig.nativeName} ·{' '}
-              {index.alphabet.length} letters
+              {index.totalAnimals} curated {collection.itemPlural} in {langConfig.nativeName} ·{' '}
+              {playableAlphabet.length} active letters
             </span>
           </div>
           <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[#1D2A23] sm:text-4xl">
-            How many animals can you name from {index.alphabet[0]} to{' '}
-            {index.alphabet[index.alphabet.length - 1]}?
+            {collection.heroTitle(
+              index.alphabet[0] ?? 'A',
+              index.alphabet[index.alphabet.length - 1] ?? 'Z'
+            )}
           </h1>
           <p className="mx-auto mt-2.5 max-w-xl text-sm leading-relaxed text-[#56635B] sm:text-base">
-            Name authentic common animals alphabetically — base names only like{' '}
-            <span className="font-medium text-[#1D2A23]">anaconda</span> or{' '}
-            <span className="font-medium text-[#1D2A23]">gorilla</span>, never color-prefixed
-            species variants.
+            {collection.heroSubtitlePrefix}{' '}
+            <span className="font-medium text-[#1D2A23]">{collection.heroExamples[0]}</span> or{' '}
+            <span className="font-medium text-[#1D2A23]">{collection.heroExamples[1]}</span>
+            {collection.heroSubtitleSuffix}
           </p>
         </div>
 
         {/* Main Setup Card */}
         <div className="rounded-3xl border border-[#E6DFD3] bg-white p-5 shadow-sm shadow-[#1D2A23]/4 sm:p-7">
-          {/* Mode Selection */}
           <div>
             <label className="mb-3 block text-xs font-semibold tracking-wider text-[#828E86] uppercase">
               Choose Challenge Mode
@@ -400,20 +400,20 @@ export function ChallengeView({
                 [
                   {
                     id: 'sprint' as QuizMode,
-                    title: 'A → Z Alphabet Run',
-                    desc: 'Move letter by letter through the entire alphabet, naming as many animals as you know on each letter.',
+                    title: 'Alphabet Run',
+                    desc: `Move letter by letter through the alphabet, naming as many ${collection.itemPlural} as you know on each letter.`,
                     icon: Target,
                   },
                   {
                     id: 'blitz' as QuizMode,
                     title: 'Single Letter Blitz',
-                    desc: 'Focus on one letter and try to uncover as many animals starting with it as you can.',
+                    desc: `Focus on one letter and uncover as many ${collection.itemPlural} starting with it as you can.`,
                     icon: Zap,
                   },
                   {
                     id: 'open' as QuizMode,
                     title: 'Open Alphabet',
-                    desc: 'Type any animal in any order and watch your A–Z board light up automatically.',
+                    desc: `Type any ${collection.itemSingular} in any order and watch your alphabet board light up automatically.`,
                     icon: Sparkles,
                   },
                 ] as const
@@ -455,10 +455,11 @@ export function ChallengeView({
             <div className="mt-5 flex items-center justify-between gap-4 rounded-2xl border border-[#ECE6DA] bg-[#FAF7F2]/75 px-4 py-3">
               <div>
                 <div className="text-sm font-medium text-[#1D2A23]">
-                  Auto-advance after 1 animal per letter
+                  Auto-advance after 1 match per letter
                 </div>
                 <div className="text-xs text-[#6A776F]">
-                  Leave off to name as many animals as possible on each letter before stepping ahead.
+                  Leave off to name as many {collection.itemPlural} as possible on each letter before
+                  stepping ahead.
                 </div>
               </div>
               <button
@@ -487,7 +488,7 @@ export function ChallengeView({
                     Select Target Letter
                   </span>
                   <span className="ml-2 text-xs text-[#56635B]">
-                    ({totalsByLetter[blitzLetter] ?? 0} animals for{' '}
+                    ({totalsByLetter[blitzLetter] ?? 0} entries for{' '}
                     <strong className="text-[#1D2A23]">{blitzLetter}</strong>)
                   </span>
                 </div>
@@ -502,25 +503,34 @@ export function ChallengeView({
               </div>
               <div className="grid grid-cols-7 gap-1.5 sm:grid-cols-14">
                 {index.alphabet.map((letter) => {
-                  const selected = blitzLetter === letter;
+                  const total = totalsByLetter[letter] ?? 0;
+                  const disabled = total === 0;
+                  const selected = blitzLetter === letter && !disabled;
                   return (
                     <button
                       key={letter}
                       type="button"
-                      onClick={() => setBlitzLetter(letter)}
+                      disabled={disabled}
+                      onClick={() => !disabled && setBlitzLetter(letter)}
                       className={`flex h-10 flex-col items-center justify-center rounded-xl border text-xs transition-all ${
-                        selected
-                          ? 'border-[#2B5B44] bg-[#2B5B44] font-semibold text-white shadow-xs'
-                          : 'border-[#E6DFD3] bg-white text-[#3E4C44] hover:border-[#BDB3A0]'
+                        disabled
+                          ? 'cursor-not-allowed border-[#EFEAE0] bg-[#FAF7F2]/60 text-[#C4CBC6]'
+                          : selected
+                            ? 'border-[#2B5B44] bg-[#2B5B44] font-semibold text-white shadow-xs'
+                            : 'border-[#E6DFD3] bg-white text-[#3E4C44] hover:border-[#BDB3A0]'
                       }`}
                     >
                       <span className="font-serif-display text-sm leading-none">{letter}</span>
                       <span
                         className={`font-mono-num mt-0.5 text-[9px] leading-none ${
-                          selected ? 'text-white/80' : 'text-[#96A19A]'
+                          disabled
+                            ? 'text-[#D0D5D1]'
+                            : selected
+                              ? 'text-white/80'
+                              : 'text-[#96A19A]'
                         }`}
                       >
-                        {totalsByLetter[letter] ?? 0}
+                        {disabled ? '—' : total}
                       </span>
                     </button>
                   );
@@ -573,11 +583,13 @@ export function ChallengeView({
           <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E6DFD3] bg-white/80 px-5 py-3.5 text-sm">
             <div className="flex items-center gap-2 font-medium text-[#1D2A23]">
               <Award className="h-4.5 w-4.5 text-[#B57F24]" />
-              <span>Personal Best ({langConfig.nativeName})</span>
+              <span>
+                Personal Best ({collection.shortName} · {langConfig.nativeName})
+              </span>
             </div>
             <div className="flex flex-wrap items-center gap-5 text-xs text-[#56635B]">
               <span>
-                Most animals:{' '}
+                Most named:{' '}
                 <strong className="font-mono-num text-sm text-[#1D2A23]">
                   {bestRecord.mostAnimals}
                 </strong>
@@ -585,12 +597,12 @@ export function ChallengeView({
               <span>
                 Letters covered:{' '}
                 <strong className="font-mono-num text-sm text-[#1D2A23]">
-                  {bestRecord.mostLetters}/{index.alphabet.length}
+                  {bestRecord.mostLetters}/{playableAlphabet.length}
                 </strong>
               </span>
               {bestRecord.fastestFullAlphabetSeconds !== null && (
                 <span>
-                  Full A–Z record:{' '}
+                  Full alphabet record:{' '}
                   <strong className="font-mono-num text-sm text-[#2B5B44]">
                     {formatDuration(bestRecord.fastestFullAlphabetSeconds)}
                   </strong>
@@ -616,11 +628,10 @@ export function ChallengeView({
     const activeLetterFound = countsByLetter[activeLetter] ?? 0;
 
     return (
-      <div className="animate-fade-up mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8">
+      <div className="animate-fade-up mx-auto max-w-5xl px-4 py-5 sm:px-6 sm:py-7">
         {/* Top Live Status Bar */}
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E6DFD3] bg-white px-4 py-3 shadow-2xs sm:px-5">
           <div className="flex items-center gap-3">
-            {/* Timer Pill */}
             <div
               className={`font-mono-num flex items-center gap-2 rounded-xl border px-3 py-1.5 text-base font-semibold transition-colors ${
                 isTimerUrgent
@@ -649,7 +660,6 @@ export function ChallengeView({
             </button>
           </div>
 
-          {/* Live Counters */}
           <div className="flex items-center gap-4 text-sm">
             <div className="flex items-baseline gap-1.5">
               <span className="font-mono-num text-lg font-semibold text-[#2B5B44]">
@@ -665,7 +675,7 @@ export function ChallengeView({
                 <span className="font-mono-num text-lg font-semibold text-[#1D2A23]">
                   {lettersCompleted}
                 </span>
-                <span className="text-xs text-[#6C7A71]">/ {index.alphabet.length} letters</span>
+                <span className="text-xs text-[#6C7A71]">/ {playableAlphabet.length} letters</span>
               </div>
             )}
 
@@ -680,7 +690,7 @@ export function ChallengeView({
           </div>
         </div>
 
-        {/* Alphabet Progress Strip (for Sprint & Open modes) */}
+        {/* Alphabet Progress Strip */}
         {mode !== 'blitz' && (
           <div className="mb-5">
             <AlphabetBoard
@@ -738,10 +748,10 @@ export function ChallengeView({
                     <div>
                       <div className="text-xs font-semibold tracking-wider text-[#828E86] uppercase">
                         {mode === 'blitz' ? 'Single Letter Blitz' : 'Current Letter'} ·{' '}
-                        {langConfig.nativeName}
+                        {collection.shortName} · {langConfig.nativeName}
                       </div>
                       <h2 className="font-serif-display mt-0.5 text-2xl font-semibold text-[#1D2A23]">
-                        Animals starting with “{activeLetter}”
+                        {collection.name} starting with “{activeLetter}”
                       </h2>
                       <div className="mt-1 flex items-center gap-2 text-xs text-[#56635B]">
                         <span className="font-mono-num font-semibold text-[#2B5B44]">
@@ -789,13 +799,13 @@ export function ChallengeView({
                 <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
                   <div>
                     <div className="text-xs font-semibold tracking-wider text-[#828E86] uppercase">
-                      Open Alphabet · {langConfig.nativeName}
+                      Open Alphabet · {collection.shortName} · {langConfig.nativeName}
                     </div>
                     <h2 className="font-serif-display mt-0.5 text-2xl font-semibold text-[#1D2A23]">
-                      Name any animal in any order
+                      Name any {collection.itemSingular} in any order
                     </h2>
                     <p className="mt-1 text-xs text-[#6C7A71]">
-                      Every valid animal automatically files itself under its starting letter above.
+                      Every valid match automatically files itself under its starting letter above.
                     </p>
                   </div>
                   <button
@@ -856,7 +866,9 @@ export function ChallengeView({
                         stepLetter(1);
                       }
                     }}
-                    placeholder={PLACEHOLDERS[language](mode === 'open' ? null : activeLetter)}
+                    placeholder={collection.placeholders[language](
+                      mode === 'open' ? null : activeLetter
+                    )}
                     autoComplete="off"
                     autoCorrect="off"
                     spellCheck={false}
@@ -896,14 +908,14 @@ export function ChallengeView({
                 </div>
               </form>
 
-              {/* Discovered Animals Tray */}
+              {/* Discovered Tray */}
               <div className="mt-6 border-t border-[#EFEAE0] pt-5">
                 <div className="mb-3 flex items-center justify-between">
                   <div className="text-xs font-semibold tracking-wider text-[#828E86] uppercase">
                     {mode === 'open'
                       ? openFilterLetter
                         ? `Discovered under "${openFilterLetter}" (${visibleDiscovered.length})`
-                        : `Discovered Animals (${visibleDiscovered.length})`
+                        : `Discovered (${visibleDiscovered.length})`
                       : `Discovered for "${activeLetter}" (${visibleDiscovered.length})`}
                   </div>
                   {mode === 'open' && openFilterLetter && (
@@ -920,17 +932,17 @@ export function ChallengeView({
                 {visibleDiscovered.length === 0 ? (
                   <div className="rounded-2xl border border-dashed border-[#E2DACB] bg-[#FAF7F2]/50 py-8 text-center text-sm text-[#8B978F]">
                     {mode === 'open'
-                      ? 'Start typing any animal to fill your field journal.'
-                      : `No “${activeLetter}” animals named yet — type one above to begin.`}
+                      ? `Start typing any ${collection.itemSingular} to fill your field journal.`
+                      : `No “${activeLetter}” entries named yet — type one above to begin.`}
                   </div>
                 ) : (
                   <div className="flex flex-wrap gap-2">
                     {visibleDiscovered.map((item) => {
-                      const animal = index.byId.get(item.animalId);
-                      const category = animal?.category ?? 'mammal';
-                      const otherTranslations = animal
+                      const entry = index.byId.get(item.animalId);
+                      const category = entry?.category ?? collection.categories[0];
+                      const otherTranslations = entry
                         ? ACTIVE_LANGUAGES.filter((l) => l.code !== language)
-                            .map((l) => `${l.shortLabel}: ${animal.translations[l.code].name}`)
+                            .map((l) => `${l.shortLabel}: ${entry.translations[l.code].name}`)
                             .join(' · ')
                         : '';
                       return (
@@ -960,19 +972,19 @@ export function ChallengeView({
   }
 
   // ===================== PHASE 3: SUMMARY =====================
-  const reviewAnimals = index.byLetter[reviewLetter] ?? [];
-  const reviewFound = reviewAnimals.filter((a) => foundIdSet.has(a.id));
-  const reviewMissed = reviewAnimals.filter((a) => !foundIdSet.has(a.id));
+  const reviewItems = index.byLetter[reviewLetter] ?? [];
+  const reviewFound = reviewItems.filter((a) => foundIdSet.has(a.id));
+  const reviewMissed = reviewItems.filter((a) => !foundIdSet.has(a.id));
 
   return (
-    <div className="animate-fade-up mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
+    <div className="animate-fade-up mx-auto max-w-5xl px-4 py-7 sm:px-6 sm:py-9">
       {/* Scorecard */}
       <div className="rounded-3xl border border-[#E6DFD3] bg-white p-6 shadow-sm shadow-[#1D2A23]/4 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <div className="mb-2 flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-[#EBF3EE] px-3 py-1 text-xs font-semibold text-[#2B5B44]">
-                Challenge Complete · {langConfig.nativeName}
+                Challenge Complete · {collection.shortName} · {langConfig.nativeName}
               </span>
               {(newBestFlags.animals || newBestFlags.letters) && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-[#FBF5E8] px-3 py-1 text-xs font-semibold text-[#9E6A11]">
@@ -991,7 +1003,7 @@ export function ChallengeView({
                     : 'Nice field journal session!'}
             </h1>
             <p className="mt-1 text-sm text-[#56635B]">
-              Inspect any letter below to see the animals you found alongside new ones to learn.
+              Inspect any letter below to see what you found alongside new entries to learn.
             </p>
           </div>
 
@@ -1017,7 +1029,7 @@ export function ChallengeView({
         {/* Stat Tiles */}
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           <div className="rounded-2xl border border-[#EFEAE0] bg-[#FAF7F2]/70 p-4">
-            <div className="text-xs font-medium text-[#7B887F]">Animals Named</div>
+            <div className="text-xs font-medium text-[#7B887F]">Total Named</div>
             <div className="font-mono-num mt-1 text-2xl font-semibold text-[#2B5B44]">
               {discovered.length}
             </div>
@@ -1029,7 +1041,7 @@ export function ChallengeView({
             <div className="font-mono-num mt-1 text-2xl font-semibold text-[#1D2A23]">
               {mode === 'blitz'
                 ? `${countsByLetter[blitzLetter] ?? 0}/${totalsByLetter[blitzLetter] ?? 0}`
-                : `${lettersCompleted}/${index.alphabet.length}`}
+                : `${lettersCompleted}/${playableAlphabet.length}`}
             </div>
           </div>
           <div className="rounded-2xl border border-[#EFEAE0] bg-[#FAF7F2]/70 p-4">
@@ -1052,7 +1064,7 @@ export function ChallengeView({
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-serif-display text-xl font-semibold text-[#1D2A23]">
-              Review & Discover by Letter
+              Review &amp; Discover by Letter
             </h2>
             <p className="text-xs text-[#6C7A71]">
               Select any letter to see what you recalled and explore the rest of the collection.
@@ -1088,12 +1100,12 @@ export function ChallengeView({
           </div>
 
           <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-            {[...reviewFound, ...reviewMissed].map((animal) => {
-              const wasFound = foundIdSet.has(animal.id);
-              const catStyle = CATEGORY_STYLE[animal.category];
+            {[...reviewFound, ...reviewMissed].map((entry) => {
+              const wasFound = foundIdSet.has(entry.id);
+              const catStyle = CATEGORY_STYLE[entry.category];
               return (
                 <div
-                  key={animal.id}
+                  key={entry.id}
                   className={`rounded-2xl border p-3.5 transition-colors ${
                     wasFound
                       ? 'border-[#B9D6C5] bg-[#EBF3EE]/60'
@@ -1108,14 +1120,14 @@ export function ChallengeView({
                         </span>
                       )}
                       <span className="font-serif-display text-base font-semibold text-[#1D2A23]">
-                        {animal.translations[language].name}
+                        {entry.translations[language].name}
                       </span>
                     </div>
                     <span
                       className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-medium ${catStyle.badgeBg} ${catStyle.badgeText}`}
                     >
-                      <CategoryIcon category={animal.category} className="h-2.5 w-2.5" />
-                      {CATEGORY_LABELS[language][animal.category]}
+                      <CategoryIcon category={entry.category} className="h-2.5 w-2.5" />
+                      {CATEGORY_LABELS[language][entry.category]}
                     </span>
                   </div>
 
@@ -1126,7 +1138,7 @@ export function ChallengeView({
                         <span className="font-mono-num mr-1 text-[10px] font-semibold text-[#8A968E]">
                           {otherLang.shortLabel}
                         </span>
-                        {animal.translations[otherLang.code].name}
+                        {entry.translations[otherLang.code].name}
                       </span>
                     ))}
                   </div>

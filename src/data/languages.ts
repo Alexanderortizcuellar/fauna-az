@@ -1,4 +1,9 @@
-import type { ActiveLanguageCode, LanguageCode, LanguageConfig } from '../types/animal';
+import type {
+  ActiveLanguageCode,
+  EntryCategory,
+  LanguageCode,
+  LanguageConfig,
+} from '../types/animal';
 
 const LATIN_AZ = [
   'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M',
@@ -10,9 +15,9 @@ const SPANISH_ALPHABET = [
   'N', 'Ñ', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z',
 ];
 
-// 29 playable Russian starting letters (excludes Ъ, Ы, Ь, and Й which do not start base animal names)
+// 30 playable Russian starting letters (excludes Ъ, Ы, Ь which never start Russian words)
 const RUSSIAN_ALPHABET = [
-  'А', 'Б', 'В', 'Г', 'Д', 'Е', 'Ё', 'Ж', 'З', 'И', 'К', 'Л', 'М',
+  'А', 'Б', 'В', 'Г', 'Д', 'Е', 'Ё', 'Ж', 'З', 'И', 'Й', 'К', 'Л', 'М',
   'Н', 'О', 'П', 'Р', 'С', 'Т', 'У', 'Ф', 'Х', 'Ц', 'Ч', 'Ш', 'Щ', 'Э', 'Ю', 'Я',
 ];
 
@@ -66,7 +71,7 @@ export const LANGUAGES: LanguageConfig[] = [
     shortLabel: 'RU',
     script: 'cyrillic',
     alphabet: RUSSIAN_ALPHABET,
-    distinctDiacriticLetters: ['Ё'],
+    distinctDiacriticLetters: ['Ё', 'Й'],
     available: true,
   },
   {
@@ -94,7 +99,7 @@ export const LANGUAGE_MAP: Record<LanguageCode, LanguageConfig> = LANGUAGES.redu
 
 export const CATEGORY_LABELS: Record<
   ActiveLanguageCode,
-  Record<'all' | 'mammal' | 'bird' | 'reptile' | 'amphibian' | 'fish' | 'invertebrate', string>
+  Record<'all' | EntryCategory, string>
 > = {
   en: {
     all: 'All',
@@ -104,6 +109,12 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Amphibian',
     fish: 'Fish',
     invertebrate: 'Invertebrate',
+    fruit: 'Fruit',
+    berry: 'Berry',
+    vegetable: 'Vegetable',
+    root: 'Root & Bulb',
+    legume: 'Legume',
+    herb: 'Herb',
   },
   es: {
     all: 'Todos',
@@ -113,6 +124,12 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Anfibio',
     fish: 'Pez',
     invertebrate: 'Invertebrado',
+    fruit: 'Fruta',
+    berry: 'Baya',
+    vegetable: 'Verdura',
+    root: 'Raíz y bulbo',
+    legume: 'Legumbre',
+    herb: 'Hierba',
   },
   fr: {
     all: 'Tous',
@@ -122,6 +139,12 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Amphibien',
     fish: 'Poisson',
     invertebrate: 'Invertébré',
+    fruit: 'Fruit',
+    berry: 'Baie',
+    vegetable: 'Légume',
+    root: 'Racine & bulbe',
+    legume: 'Légumineuse',
+    herb: 'Herbe',
   },
   de: {
     all: 'Alle',
@@ -131,6 +154,12 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Amphibie',
     fish: 'Fisch',
     invertebrate: 'Wirbelloses',
+    fruit: 'Obst',
+    berry: 'Beere',
+    vegetable: 'Gemüse',
+    root: 'Wurzel & Knolle',
+    legume: 'Hülsenfrucht',
+    herb: 'Kraut',
   },
   ru: {
     all: 'Все',
@@ -140,6 +169,12 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Амфибия',
     fish: 'Рыба',
     invertebrate: 'Беспозвоночное',
+    fruit: 'Фрукт',
+    berry: 'Ягода',
+    vegetable: 'Овощ',
+    root: 'Корнеплод',
+    legume: 'Бобовые',
+    herb: 'Трава',
   },
   el: {
     all: 'Όλα',
@@ -149,5 +184,11 @@ export const CATEGORY_LABELS: Record<
     amphibian: 'Αμφίβιο',
     fish: 'Ψάρι',
     invertebrate: 'Ασπόνδυλο',
+    fruit: 'Φρούτο',
+    berry: 'Μούρο',
+    vegetable: 'Λαχανικό',
+    root: 'Ρίζα & βολβός',
+    legume: 'Όσπριο',
+    herb: 'Βότανο',
   },
 };

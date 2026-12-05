@@ -1,15 +1,29 @@
-import { Bug, Droplets, Feather, Fish, Leaf, PawPrint } from 'lucide-react';
-import type { AnimalCategory } from '../types/animal';
+import {
+  Apple,
+  Bean,
+  Bug,
+  Carrot,
+  Cherry,
+  Droplets,
+  Feather,
+  Fish,
+  Flower2,
+  Leaf,
+  PawPrint,
+  Sprout,
+} from 'lucide-react';
+import type { EntryCategory } from '../types/animal';
 
 interface CategoryIconProps {
-  category: AnimalCategory;
+  category: EntryCategory;
   className?: string;
 }
 
 export const CATEGORY_STYLE: Record<
-  AnimalCategory,
+  EntryCategory,
   { badgeBg: string; badgeText: string; dot: string }
 > = {
+  // Animal categories
   mammal: {
     badgeBg: 'bg-[#F5EFE6]',
     badgeText: 'text-[#7A5230]',
@@ -40,6 +54,37 @@ export const CATEGORY_STYLE: Record<
     badgeText: 'text-[#8C4D30]',
     dot: 'bg-[#BF6C45]',
   },
+  // Fruits & Vegetables categories
+  fruit: {
+    badgeBg: 'bg-[#FBF0EA]',
+    badgeText: 'text-[#9C4A27]',
+    dot: 'bg-[#C96B40]',
+  },
+  berry: {
+    badgeBg: 'bg-[#F7EEF4]',
+    badgeText: 'text-[#7C365D]',
+    dot: 'bg-[#A64F7F]',
+  },
+  vegetable: {
+    badgeBg: 'bg-[#EBF4EE]',
+    badgeText: 'text-[#2B5D42]',
+    dot: 'bg-[#3F805C]',
+  },
+  root: {
+    badgeBg: 'bg-[#F7F1E6]',
+    badgeText: 'text-[#825624]',
+    dot: 'bg-[#B37A38]',
+  },
+  legume: {
+    badgeBg: 'bg-[#F3F3E7]',
+    badgeText: 'text-[#5D6328]',
+    dot: 'bg-[#868E3F]',
+  },
+  herb: {
+    badgeBg: 'bg-[#EAF4F0]',
+    badgeText: 'text-[#286352]',
+    dot: 'bg-[#3B8872]',
+  },
 };
 
 export function CategoryIcon({ category, className = 'w-3.5 h-3.5' }: CategoryIconProps) {
@@ -56,5 +101,17 @@ export function CategoryIcon({ category, className = 'w-3.5 h-3.5' }: CategoryIc
       return <Fish className={className} strokeWidth={1.9} />;
     case 'invertebrate':
       return <Bug className={className} strokeWidth={1.9} />;
+    case 'fruit':
+      return <Apple className={className} strokeWidth={1.9} />;
+    case 'berry':
+      return <Cherry className={className} strokeWidth={1.9} />;
+    case 'vegetable':
+      return <Sprout className={className} strokeWidth={1.9} />;
+    case 'root':
+      return <Carrot className={className} strokeWidth={1.9} />;
+    case 'legume':
+      return <Bean className={className} strokeWidth={1.9} />;
+    case 'herb':
+      return <Flower2 className={className} strokeWidth={1.9} />;
   }
 }

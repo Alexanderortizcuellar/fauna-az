@@ -8,7 +8,8 @@ interface HeaderProps {
   onTabChange: (tab: 'challenge' | 'atlas') => void;
   language: ActiveLanguageCode;
   onLanguageChange: (lang: ActiveLanguageCode) => void;
-  totalAnimals: number;
+  totalItems: number;
+  collectionShortName: string;
   quizRunning: boolean;
 }
 
@@ -17,7 +18,8 @@ export function Header({
   onTabChange,
   language,
   onLanguageChange,
-  totalAnimals,
+  totalItems,
+  collectionShortName,
   quizRunning,
 }: HeaderProps) {
   const [dropdownOpen, setDropdownOpen] = useState(false);
@@ -49,10 +51,10 @@ export function Header({
           <div>
             <div className="flex items-baseline gap-2">
               <span className="font-serif-display text-lg font-semibold tracking-tight text-[#1D2A23]">
-                Fauna A–Z
+                Fauna &amp; Flora A–Z
               </span>
               <span className="hidden text-xs font-medium text-[#828E86] sm:inline">
-                {totalAnimals} animals
+                {totalItems} {collectionShortName.toLowerCase()}
               </span>
             </div>
             <p className="hidden text-[11px] leading-none text-[#6C7A71] sm:block">
@@ -91,7 +93,7 @@ export function Header({
             }`}
           >
             <BookOpen className="h-4 w-4" strokeWidth={1.9} />
-            <span>Animal Atlas</span>
+            <span>Atlas</span>
           </button>
         </nav>
 
